@@ -17,7 +17,7 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 | Rémi Gros-Jean | Project Manager, Data visualization, Build management |
 | Madeline Orr   | Architect, Back-end, Data management                  |
 | Jeremy Dufour  | UI design, QA                                         |
-| Baba Ly        | Front-end                                             |
+| Baba Ly        | Front-end, Note-taker                                 |
 
 ## Customer
 
