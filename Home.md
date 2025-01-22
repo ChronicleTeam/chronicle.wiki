@@ -12,12 +12,12 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 
 ## Team Members and Roles
 
-| Name           | Role |
-| -------------- | ---- |
-| Rémi Gros-Jean |      |
-| Madeline Orr   |      |
-| Jeremy Dufour  |      |
-| Baba Ly        |      |
+| Name           | Role                                                  |
+| -------------- | ----------------------------------------------------- |
+| Rémi Gros-Jean | Project Manager, Data visualization, Build management |
+| Madeline Orr   | Architect, Back-end, Data management                  |
+| Jeremy Dufour  | UI design, QA                                         |
+| Baba Ly        | Front-end                                             |
 
 ## Customer
 
@@ -25,8 +25,26 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 
 ## Expected Architecture
 
+- A Rust web server handling visualization and data management (local or remote), and sharing.
+- Front end in something else.
+
+
 ## Anticipated Risks
+
+- UI/UX
+- Rust knowledge
+- Data visualization
+- Performance
+- Storage space
+- Import/Export formats
 
 ## Legal and Social Issues
 
+- Data security
+- User privacy
+- Confidentiality
+- Misleading visualizations
+
 ## Initial Plans
+
+
