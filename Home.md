@@ -21,7 +21,41 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 
 ## Customer
 
+*Name*: Janelle McInnis
+
+*Affiliation*: Defence Research and Development Canada (DRDC)
+
+*Email*: janelle.mcinnis@forces.gc.ca
+
 ## Objectives
+
+### Benefits to the customer
+
+
+### Key things to accomplish
+User interface and functionality for the following:
+
+- Data management
+  - Table creation, modification, and deletion.
+  - Insert, modify, and delete table entries.
+  - Create, modify, and delete table fields (field types TBD).
+  - View tables and allow filtering and sorting by field.
+  - Tables can be exported and imported (file formats TBD).
+  - Tables can be shared among users with access control.
+- Data visualization
+  - Creation, modification, and deletion of dashboards
+  - Dashboards allow for creating table views.
+    - A table view is a selection of data from one or more tables that is possibly filtered, sorted, or aggregated.
+  - Dashboards allow creating 2d plots (plot types TBD).
+  - Dashboards allow placing the plots and views on a canvas.
+  - Dashboards can be exported to an image file (file formats TBD).
+  - Dashboards can be shared among users with access control.
+  - Dashboards are updated when the data changes.
+
+
+### Criteria for success
+A functioning web application that can be opened on a modern web browser. The application should be accessible from a DRDC workstation and laptop. The application server and data should be hosted on a DRDC network for confidentiality.
+
 
 ## Expected Architecture
 
