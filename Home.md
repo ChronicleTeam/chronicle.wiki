@@ -30,7 +30,11 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 ## Objectives
 
 ### Benefits to the customer
+Our customer would use Chronicle to manage and share data with team members, getting a view of what is currently happening without having to ask for updates.
 
+For example, to coordinate and manage different projects from team members. The client can create a table containing the project name, progress, blockers, members, and deadlines, then share it with team members. Team members can then modify progress, add blockers, or add notes for the client.
+
+The client can then create a dashboard visualizing the progress over time of the members, see which projects are completed, and the most recent notes and blockers.
 
 ### Key things to accomplish
 User interface and functionality for the following:
@@ -42,6 +46,7 @@ User interface and functionality for the following:
   - View tables and allow filtering and sorting by field.
   - Tables can be exported and imported (file formats TBD).
   - Tables can be shared among users with access control.
+
 - Data visualization
   - Creation, modification, and deletion of dashboards
   - Dashboards allow for creating table views.
