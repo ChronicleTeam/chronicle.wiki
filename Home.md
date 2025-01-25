@@ -64,9 +64,17 @@ A functioning web application that can be opened on a modern web browser. The ap
 
 ## Expected Architecture
 
-- A Rust web server handling visualization and data management (local or remote), and sharing.
-- Front end in something else.
+- Back end in Axum responsible for:
+  - CRUD operations on tables
+  - Data filtering, sorting, and aggregation
+  - Data import and export
+  - Generating plots
+  - Sharing tables and dashboards
+  - Table and dashboard access control
 
+- Front end in Svelte for user interface and interactivity.
+
+The web server and CDN should be hosted by DRDC.
 
 ## Anticipated Risks
 
@@ -87,4 +95,5 @@ A functioning web application that can be opened on a modern web browser. The ap
 
 ## Initial Plans
 
+Set up a local environment to run Axum and Svelte on one machine for development, with hot reloading. Look into containerization if its possible with DRDC servers. Focus on UI and basic functionality before import/export and data sharing.
 
