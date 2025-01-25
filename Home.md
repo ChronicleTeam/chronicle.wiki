@@ -70,19 +70,20 @@ A functioning web application that can be opened on a modern web browser. The ap
 
 ## Anticipated Risks
 
-- UI/UX
-- Rust knowledge
-- Data visualization
-- Performance
-- Storage space
-- Import/Export formats
+- Difficulty integrating with DRDC networks.
+- Difficulty implementing table and dashboard sharing.
+- UI that is too complex.
+- Features that are too complex/unnecessary.
+- Too many features leading to complex code and design.
+- Limited Rust knowledge and of its libraries for some members.
+- Performance issues with data visualization.
 
 ## Legal and Social Issues
 
-- Data security
-- User privacy
-- Confidentiality
-- Misleading visualizations
+- Data confidentiality and security.
+- Data loss prevention and integrity.
+- User access control for sharing dashboards or tables.
+- Created visualizations could be misleading.
 
 ## Initial Plans
 
