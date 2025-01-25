@@ -32,7 +32,7 @@ Finally, Chronicle will allow importing and exporting data and provide an option
 ### Benefits to the customer
 Our customer would use Chronicle to manage and share data with team members, getting a view of what is currently happening without having to ask for updates.
 
-For example, to coordinate and manage different projects from team members. The client can create a table containing the project name, progress, blockers, members, and deadlines, then share it with team members. Team members can then modify progress, add blockers, or add notes for the client.
+For example, Chronicle can be used to coordinate and manage different projects from team members. The client can create a table containing the project name, progress, blockers, members, and deadlines, then share it with team members. Team members can then modify progress, add blockers, or add notes for the client.
 
 The client can then create a dashboard visualizing the progress over time of the members, see which projects are completed, and the most recent notes and blockers.
 
