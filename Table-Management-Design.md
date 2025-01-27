@@ -41,8 +41,10 @@ Here an example:
 | Juliet      | juliet@example.com |
 
 
-## CRUD operations
+## Database schema
 
-## User interface
 
 ## Table sharing
+
+
+## User interface
