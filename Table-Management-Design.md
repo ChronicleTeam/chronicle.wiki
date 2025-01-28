@@ -2,23 +2,22 @@ Use this as inspiration https://github.com/giowck/symphytum
 
 ## Field types
 
-| Field name        | Description                                | Options                                                |
-| ----------------- | ------------------------------------------ | ------------------------------------------------------ |
-| Text              | Generic text.                              | is required                                            |
-| Number            | Any real number.                           | is required, value range, number format                |
-| Money             | An amount of money.                        | is required, currency type, value range, number format |
-| Date              | A date and time in the future or past.     | is required, time format                               |
-| Time              | A time value.                              | is required, value range, time format                  |
-| Web link          | URL.                                       | is required                                            |
-| Email             | An email address.                          | is required                                            |
-| Checkbox          | A checkbox indicating a true or false.     |                                                        |
-| Enumeration       | A drop-down list of possible items.        | is required, possible items, default item              |
-| Creation date     | Shows the creation date of the record.     | time format                                            |
-| Modification date | Shows the modification date of the record. | time format                                            |
-| Progress          | A progress bar for a task.                 | total steps                                            |
-| Image             | An image file.                             | is required                                            |
-| File              | An generic file.                           | is required                                            |
-| Table             | A reference to another table               | depends on the reference table's fields                |
+| Field name        | Description                                | Options                                           |
+| ----------------- | ------------------------------------------ | ------------------------------------------------- |
+| Text              | Generic text.                              | is required                                       |
+| Number            | Any real number.                           | is required, value range, number format, is money |
+| Date              | A date and time in the future or past.     | is required, time format                          |
+| Time              | A time value.                              | is required, value range, time format             |
+| Web link          | URL.                                       | is required                                       |
+| Email             | An email address.                          | is required                                       |
+| Checkbox          | A checkbox indicating a true or false.     |                                                   |
+| Enumeration       | A drop-down list of possible items.        | is required, possible items, default item         |
+| Creation date     | Shows the creation date of the record.     | time format                                       |
+| Modification date | Shows the modification date of the record. | time format                                       |
+| Progress          | A progress bar for a task.                 | total steps                                       |
+| Image             | An image file.                             | is required                                       |
+| File              | An generic file.                           | is required                                       |
+| Table             | A reference to another table               | depends on the reference table's fields           |
 
 Here an example:
 **Team**
