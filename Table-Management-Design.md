@@ -7,8 +7,7 @@ Use this as inspiration https://github.com/giowck/symphytum
 | Text              | Generic text.                              | is required                                       |
 | Number            | Any real number.                           | is required, value range, number format, is money |
 | Progress          | A progress bar for a task.                 | total steps                                       |
-| Date              | A date and time.                           | is required, value range, time format             |
-| Time              | A time of day (24 hours).                  | is required, value range, time format             |
+| Date Time         | A date and/or time.                        | is required, value range, time format             |
 | Interval          | An interval of time.                       | is required, value range, time format             |
 | Web link          | URL.                                       | is required                                       |
 | Email             | An email address.                          | is required                                       |
