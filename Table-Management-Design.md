@@ -11,7 +11,7 @@ Use this as inspiration https://github.com/giowck/symphytum
 | Interval          | An interval of time.                       | is required, value range, time format             |
 | Web link          | URL.                                       | is required                                       |
 | Email             | An email address.                          | is required                                       |
-| Checkbox          | A checkbox indicating a true or false.     |                                                   |
+| Checkbox          | A checkbox indicating a true or false.     | default on or off                                 |
 | Enumeration       | A drop-down list of possible items.        | is required, possible items, default item         |
 | Creation date     | Shows the creation date of the record.     | time format                                       |
 | Modification date | Shows the modification date of the record. | time format                                       |
