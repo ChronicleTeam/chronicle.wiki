@@ -33,8 +33,7 @@
   - Limited access for members.
   - View-only access for certain users.
 
-#### **Data Sharing Constraints:**
-- Janelle cannot share real data but will provide fake data for testing and development.
+
 
 
 
