@@ -1,11 +1,11 @@
 # Client Meetings
 
-### January 29, 2025
-#### **About Their Work:**
+## January 29, 2025
+#### About Their Work:
 - They build tools for the military.
 - Their work involves software development and data analysis.
 
-#### **Key Needs and Requirements:**
+#### Key Needs and Requirements:
 - **Task Management:**
   - Currently, tasks are collected from emails.
   - They want task assignments to be synchronous and managed within the app.
@@ -24,12 +24,12 @@
   - They use Teams for team communication and SharePoint for file management.
   - Instead of sending files, they prefer sharing links (e.g., SharePoint paths).
 
-#### **Challenges:**
+### Challenges:
 - Heavy reliance on email for communication and task assignments.
 - Lack of a centralized dashboard makes managing data difficult.
 - Spreadsheets are cumbersome and inefficient for their needs.
 
-#### **Access Control:**
+#### Access Control:
 - They need granular access control:
   - Management-level permissions.
   - Limited access for members.
