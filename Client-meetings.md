@@ -1,4 +1,4 @@
-# Client Meetings 1
+# Client Meetings
 
 ### January 29, 2025
 #### **About Their Work:**
