@@ -1,4 +1,6 @@
-### **Client Meeting 1 Summary (January 29, 2025)**
+# Client Meetings 1
+
+### January 29, 2025
 #### **About Their Work:**
 - They build tools for the military.
 - Their work involves software development and data analysis.
