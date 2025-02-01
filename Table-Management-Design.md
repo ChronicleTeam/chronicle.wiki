@@ -47,3 +47,14 @@ Here an example:
 
 
 ## User interface
+**Main Page**
+![image](https://github.com/user-attachments/assets/fd2ec97d-257b-414d-89f6-03eb0ab042e5)
+
+**Adding a Row**
+![image](https://github.com/user-attachments/assets/7ae67ae7-106e-491d-baa8-8969e5d48d16)
+![image](https://github.com/user-attachments/assets/77de36dc-0453-4b49-9849-c27cad42958a)
+![image](https://github.com/user-attachments/assets/561fbaf7-d48c-45e4-9cf9-2fedef08c37b)
+
+**Editing a Table**
+![image](https://github.com/user-attachments/assets/c97ce484-b724-48fd-98af-b9d95114b1dc)
+![image](https://github.com/user-attachments/assets/997cb2cc-7c6f-4fd1-b2d7-7a5fc45e2c8e)
