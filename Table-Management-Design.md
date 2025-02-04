@@ -5,7 +5,9 @@ Use this as inspiration https://github.com/giowck/symphytum
 | Field name        | Description                                | Options                                           |
 | ----------------- | ------------------------------------------ | ------------------------------------------------- |
 | Text              | Generic text.                              | is required                                       |
-| Number            | Any real number.                           | is required, value range, number format, is money |
+| Integer           | A whole number.                            | is required, value range                          |
+| Decimal           | Any real number.                           | is required, value range, number format           |
+| Money             | Monetary amount.                           | is required, value range                          |
 | Progress          | A progress bar for a task.                 | total steps                                       |
 | Date Time         | A date and/or time.                        | is required, value range, time format             |
 | Interval          | An interval of time.                       | is required, value range, time format             |
