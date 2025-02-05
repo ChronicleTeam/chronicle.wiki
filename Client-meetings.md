@@ -1,5 +1,16 @@
 # Client Meetings
 
+## February 5, 2025
+- Client satisfied with initial UI mockups.
+- Client desires more complete and thorough mockups of the application.
+
+- Data formatting should attempt to interpret formats from other applications automatically
+- User management will need more fine-tuned control over existing alternatives
+- Data visualizations should be simple and easy to understand. Bar graphs and pie charts mentioned explicitly as examples.
+- Discussion of timeline. 
+  - MVP should be completed by at least the end of the winter/spring semester. 
+  - Full product should be completed by the end of the fall semester. 
+
 ## January 29, 2025
 #### About Their Work:
 - They build tools for the military.
