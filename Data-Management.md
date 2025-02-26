@@ -29,7 +29,7 @@ Use this as inspiration https://github.com/giowck/symphytum
 | File              | An generic file.                           | is required                                       |
 | Table             | A reference to another table               | depends on the reference table's fields           |
 
-Here an example:
+## Example table
 **Team**
 | Project name (Text) | Funding (Money) | Members (Table) | Progress (Progress) |
 | ------------------- | --------------- | --------------- | ------------------- |
