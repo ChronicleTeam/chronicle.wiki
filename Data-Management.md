@@ -1,5 +1,13 @@
 Use this as inspiration https://github.com/giowck/symphytum
 
+## Operations
+
+- CRUD for the following
+  - Tables
+  - Fields
+  - Entries
+- Import and export for CSV and Excel
+
 ## Field types
 
 | Field name        | Description                                | Options                                           |
