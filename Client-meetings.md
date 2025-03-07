@@ -1,16 +1,16 @@
 # Client Meetings
-##February 26
+## February 26
 
-####Key Points Discussed:
+#### Key Points Discussed:
 
--UI Feedback: The client is satisfied with the user interface (UI).
--Files and Images: A link for accessing files and images needs to be provided.
--Requirements Documentation: We need to write and finalize the requirements.
--Images: The client confirmed that images are not necessary for their use case.
--Database Relations: Establish relationships between tables (e.g., projects, people).
--People Linked to Projects: Ensure people are linked to projects, with support for one-to-many or many-to-many relationships.
--Priority: Import/export functionality is a top priority.
--Field Conversions: The client likes the idea of field conversions.
+- UI Feedback: The client is satisfied with the user interface (UI).
+- Files and Images: A link for accessing files and images needs to be provided.
+- Requirements Documentation: We need to write and finalize the requirements.
+- Images: The client confirmed that images are not necessary for their use case.
+- Database Relations: Establish relationships between tables (e.g., projects, people).
+- People Linked to Projects: Ensure people are linked to projects, with support for one-to-many or many-to-many relationships.
+- Priority: Import/export functionality is a top priority.
+- Field Conversions: The client likes the idea of field conversions.
 
 ## February 5, 2025
 - Client satisfied with initial UI mockups.
