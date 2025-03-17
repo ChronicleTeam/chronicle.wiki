@@ -62,6 +62,7 @@ erDiagram
     Dashboard ||--o{ Chart: has
     Chart ||--|| Table: reads
     Table ||--|| "SQL table": defines
+    "SQL table" ||--|| "SQL column": has
     Chart ||--o{ Axis: has
     Chart ||--|| "SQL view": defines
     "SQL view" ||--|| "SQL table": "based on"
