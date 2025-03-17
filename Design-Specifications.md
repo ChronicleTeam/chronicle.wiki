@@ -21,7 +21,7 @@ erDiagram
     }
     Entry {
         f_id_ Cell "Based on Field"
-        _ _ "Zero to many columns"
+        _ _ "Zero to many Field"
     }
 
     User ||--o{ Table: manages
@@ -55,7 +55,7 @@ erDiagram
     }
     Vizualisation {
         c_id_ Cell "Based on Axis"
-        _ _ "Zero to many columns"
+        _ _ "Zero to many Axis"
     }
 
     User ||--o{ Dashboard: manages
