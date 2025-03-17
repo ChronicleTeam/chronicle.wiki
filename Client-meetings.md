@@ -1,4 +1,22 @@
 # Client Meetings
+
+## March 12
+
+
+### Key Points Discussed:
+
+- Import-Export Functionality: This remains a high-priority requirement.
+- Dashboard Canvas Export: Exporting the dashboard canvas is not a top priority.
+- Data Types: Their data primarily consists of text, numbers, and dates.
+- Charts: The main chart types needed are tables, bar graphs, and line graphs.
+- Data Point Labels: Labels for each data point are not required.
+- Labels on Top of Bars: This is considered a "nice-to-have" feature.
+- Filters and Sorting: These are low-priority features.
+- Email Format: Emails do not need to be of a specific type; plain text is acceptable.
+- Hyperlinks: Hyperlinks can be treated as a data type.
+- Reference Table: A reference table is not necessary; a simple list will suffice.
+
+
 ## February 26
 
 #### Key Points Discussed:
