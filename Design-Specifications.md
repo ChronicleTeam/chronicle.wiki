@@ -62,13 +62,14 @@ erDiagram
     Dashboard ||--o{ Chart: has
     Chart ||--|| Table: reads
     Table ||--|| "SQL table": defines
-    "SQL table" ||--|| "SQL column": has
+    "SQL table" ||--o{ "SQL column": has
     Chart ||--o{ Axis: has
     Chart ||--|| "SQL view": defines
     "SQL view" ||--|| "SQL table": "based on"
     "SQL view" ||--o{ "SQL expression": has
     Axis ||--|| "SQL expression": defines
     Axis ||--|| Field: reads
+    Field ||--|| "SQL column": defines
     "SQL expression" ||--|| "SQL column": "based on"
     Vizualisation ||--|| "SQL view": is
     Vizualisation ||--o{ "SQL expression": "defined by"
