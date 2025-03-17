@@ -19,6 +19,15 @@ erDiagram
         c_id_ Cell "Based on Axis"
         _ _ "Zero to many Axis"
     }
+    Table {
+        name String
+        description String
+    }
+    Field {
+        name String
+        ordering i32
+        field_kind Json_FieldKind_
+    }
 
     User ||--o{ Dashboard: manages
     Dashboard ||--o{ Chart: has
