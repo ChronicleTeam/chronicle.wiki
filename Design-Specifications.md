@@ -49,5 +49,7 @@ erDiagram
 ```
 
 ## API Endpoints
+TODO: Rémi
 
 ## UI/UX Design
+TODO: Jeremy
