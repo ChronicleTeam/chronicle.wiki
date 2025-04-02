@@ -4,8 +4,8 @@
 **Backend**
 - [Rust](https://www.rust-lang.org/)
 - [Axum](https://github.com/tokio-rs/axum)
-- [sqlx](https://github.com/launchbadge/sqlx)
-
+- [SQLx](https://github.com/launchbadge/sqlx)
+- [Shuttle](https://www.shuttle.dev/)
 
 **Frontend**
 - [Node.js](https://nodejs.org/en)
@@ -13,7 +13,14 @@
 - [Svelte + SvelteKit](https://svelte.dev/)
 - [TailwindCSS](https://v3.tailwindcss.com/)
 - [TypeScript](https://www.typescriptlang.org/)
-- [Autoprefixer](https://autoprefixer.github.io/)
 - [Vite](https://vite.dev/)
+- [Vercel](https://vercel.com/)
 
 ## Contributors 
+
+| Contributor    | GitHub                          |
+| -------------- | ------------------------------- |
+| Rémi Gros-Jean | https://github.com/Remi1095     |
+| Jeremy Dufour  | https://github.com/J-Dufour     |
+| Baba Ly        | https://github.com/donbaba12    |
+| Madeline Orr   | https://github.com/SolidStateDj |
