@@ -1,3 +1,4 @@
+TODO: Jeremy & Rémi
 # Testing
 
 ## Test Strategy
