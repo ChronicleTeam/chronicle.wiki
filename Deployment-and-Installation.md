@@ -2,6 +2,36 @@
 
 ## Setup Instructions
 
+**For local development**
+
+### Install Rust
+
+https://www.rust-lang.org/tools/install
+
+
+### Install Shuttle
+
+https://docs.shuttle.dev/getting-started/installation
+
+### Install Node.js
+
+https://nodejs.org/en/download
+
+### Run database
+
+```bash
+docker compose up
+```
+
+### Run backend
+```bash
+echo 'TEST_USERNAME="test@example.com"
+TEST_PASSWORD="test123"
+ALLOWED_ORIGIN="http://localhost:5173"
+DATABASE_URL="postgresql://chronicle:password@localhost/chronicle"
+' > Secrets.dev.env
+```
+
 
 ## CI/CD Workflow
 

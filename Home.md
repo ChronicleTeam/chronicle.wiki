@@ -45,6 +45,8 @@ Our plan for the second semester are to complete the following tasks:
 
 These are the issues that remain to be fixed:
 - Field type conversion causes error sometimes.
+- Deleting users not implemented.
+- Deleteting table with linked charts not implemented.
 - Dashboard grid canvas is unfinished.
 - Axis creation is not tested enough.
 - Excel export should allow users to provide an existing worksheet.
