@@ -7,7 +7,7 @@
 | -------------- | --------------------------------------------------------------- | --------------- |
 | Rémi Gros-Jean | Project manager, back-end (user tables, dashboards), deployment | 10 hours/week   |
 | Madeline Orr   | Initial architecture, back-end (user management)                |                 |
-| Jeremy Dufour  | UI design and front-end (user tables, dashboards), testing      |                 |
+| Jeremy Dufour  | UI design and front-end (user tables, dashboards), testing      | 9.5 hours/week (estimated)             |
 | Baba Ly        | Front-end (home page, user table import/export), meeting notes  |                 |
 
 ## Plan reflection
