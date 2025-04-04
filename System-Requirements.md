@@ -31,5 +31,8 @@
 |Chronicle shared dashboards must have the following access rights: *Editor, Viewer*|
 
 ## Non-functional Requirements
+|Requirement Description|
+|-----------------------|
+|The system shall be accessible through a browser-based web application|
 
 ## Constraints & Assumptions
