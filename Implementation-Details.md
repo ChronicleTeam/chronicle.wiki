@@ -15,14 +15,20 @@ TODO: Rémi
 |  |  |- api/ # api-related code
 |  |  |- components/ # reusable Svelte components
 |  |  |- types/ # TypeScript type definitions
+|  |
 |  |- routes/ # web routes
-|  |  |- login,logout,register/ # user auth pages
+|  |  |- login/ # login page
+|  |  |- logout/ # logout page
+|  |  |- register/ # register page
 |  |  |- (authGuarded)/ # pages that require authentication
 |  |  |  |- tables/ # the data management page
 |  |  |  |- dashboards/ # the dashboard/canvas management page
+|  |  |
 |  |  |- +page.svelte # home page
 |  |  |- +layout.svelte # shared page layout
+|  |
 |  |- app.html,app.css,app.d.ts # Top-level Svelte app
+|
 |- ... # config files
 ```
 
