@@ -4,10 +4,68 @@ TODO: Rémi
 
 ## Code Structure
 
-### Backend
+### Back-end
+The back-end code has the following file structure:
 
-### Frontend
-The frontend code has the following structure (most lowest-level files omitted for the sake of brevity):
+- `migrations/`: Database schema.
+- `src/`: Application source code.
+  - `db/`: Database entity manipulation.
+  - `io/`: File imports and exports.
+  - `model/`: Model type definitions for responses, requests, and entities.
+  - `routes/`: Application router definition and route handlers.
+  - `main.rs`: Entry point of the application binary.
+  - `error.rs`: Custom Error type used accross the API.
+  - `*/data/`: Code concerning the data management feature.
+  - `*/viz/`: Code concerning the dashboard canvas feature.
+  - `*/users.rs`: Code concerning user authentication and authorization.
+- - `*/test/`: Unit tests.
+- `Cargo.toml`: Depedencies.
+
+
+The back-end is seperated into four distinct module with different responsabilities.
+
+`db/` is responsible for all database queries and interactions. The module defines functions to manipulate and read from the database. 
+
+All functions include the following in their signature:
+- Database connection argument:
+  - If the database is being modified:
+    ```rust
+    conn: impl Acquire<'_, Database = Postgres>,
+    ```
+  - Otherwise:
+    ```rust
+    executor: impl PgExecutor<'_>,
+    ```
+- Return type:
+  ```rust
+  sqlx::Result<*something*>
+  ```
+
+
+ `io/` is responsible for import/export functions for user tables and charts. For imports, functions take a reader and return a DTO. For exports, functions borrow a mutable writer and take a DTO and don't return anything. 
+
+`model/` is responsible for defining the types modeling the database entites, responses, and requests. Response types implement `serde::Serialize`,requests types implement `serde::Deserialize`, and database entities implement `sqlx::FromRow` or `sqlx::Type`.
+
+`routes/` is responsible for validating requests, preparing responses, and calling functions from other modules. Route handler follow the REST conventions of HTTP. 
+
+The request parameters is defined by the handler's function signature (extractor types):
+- `AuthSession`: Get the currently logged in user. Returns error if user is not authenticated.
+- `State<ApiState>`: Get the API database connection pool and configuration.
+- `Path<*something*>`: Extract the path parameters.
+- `Json<*something*>`: Extract the request JSON. Returns error on parsing failure.
+- `Form<*something*>`: Extract the request form. Returns error on parsing failure.
+- `Multipart`: Extract the request multipart. Used for passing files.
+
+As for the return data:
+- `ApiResult<Json<*something*>>`: Return JSON data or API error.
+- `ApiResult<Vec<u8>>`: Return raw bytes or API error.
+
+
+
+Each submodule 
+
+### front-end
+The front-end code has the following file structure:
 
 - `static/`: Staticly served files.
 - `src/`: Application source code.
@@ -25,7 +83,7 @@ The frontend code has the following structure (most lowest-level files omitted f
   - `app.html`, `app.css`, `app.d.ts`: Top-level Svelte application.
 - `*`: Configuration files.
 
-The basic layout of the source code has two main directories: `routes/`, where frontend code (i.e. HTML, CSS, JS/TS) is saved, and `lib/`, where shared application logic and utility code is saved.
+The basic layout of the source code has two main directories: `routes/`, where front-end code (i.e. HTML, CSS, JS/TS) is saved, and `lib/`, where shared application logic and utility code is saved.
 
 Note that SvelteKit uses [filesystem-based routing](https://svelte.dev/docs/kit/routing), which means that the directory structure of the `routes/` directory correlates with the URL structure of the website. One exception to this rule is when directory names are placed within parentheses `()`, like `(authGuarded)`. Those directories are not included in the URL, but can be used to group together common routes as done here. Thus, the `.svelte` files in `routes/(authGuarded)/tables` will be rendered and served when a request for `https://[web-address]/tables` is made to the server.
 
