@@ -7,7 +7,7 @@ TODO: Rémi
 ### Backend
 
 ### Frontend
-The frontend code has the following structure:
+The frontend code has the following structure (most lowest-level files not shown for the sake of brevity):
 ```
 /
 |- static/ # staticly served files
