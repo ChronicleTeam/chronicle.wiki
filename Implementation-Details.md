@@ -61,10 +61,7 @@ As for the return data:
 - `ApiResult<Vec<u8>>`: Return raw bytes or API error.
 
 
-
-Each submodule 
-
-### front-end
+### Front-end
 The front-end code has the following file structure:
 
 - `static/`: Staticly served files.
