@@ -10,7 +10,7 @@ This functionality is not available yet.
 ### Data Management
 #### How to create a Table
 1- Click on Add Table
-2- Enter a name for your table or import an existing table.
+- 2- Enter a name for your table or import an existing table.
 
 ## FAQ
 
