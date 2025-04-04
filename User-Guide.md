@@ -1,63 +1,77 @@
 
+# **User Guide**  
 
-# User Guide
+## **System Overview**  
+This guide provides step-by-step instructions for accessing and utilizing key features of the system.  
 
-## How to Use the System
+### **1. Authentication**  
+#### **Logging In**  
+- Enter your **username** and **password** in the designated fields.  
+- Click **Login** to access the system.  
 
-### Log in 
-Use your username and password to log in.
+#### **Registration**  
+*This feature is currently unavailable and will be introduced in a future update.*  
 
-### Register
-This functionality is not available yet.
+---  
 
-### Data Management
+### **2. Data Management**  
+#### **Creating a Table**  
+1. Click **Add Table**.  
+2. Enter a **name** for your new table **or** import an existing table.  
+3. Click **Create** or **Import** to finalize.  
 
-#### How to create a Table
-1. Click on Add Table
-2. Enter a name for your table or import an existing table
-3. Click on create or import
+#### **Adding a Field**  
+1. Select the desired table.  
+2. Click **Edit**.  
+3. Click **Add Field**.  
+4. Configure the field by specifying:  
+   - **Name**  
+   - **Data Type**  
+   - **Pertinence** (if applicable)  
+5. Click **Save**, then confirm.  
 
-#### How to add a field
-1. Select your table
-2. Click on edit
-3. Click on add field
-4. Select a name for your field
-5. Select a type for your field
-6. Select the pertinence of your field
-7. Click on save
-8. Click confirm
+#### **Adding a Row**  
+1. Click **Add Row**.  
+2. Enter the required data.  
+3. Click **Save** to confirm.  
 
+#### **Exporting a Table**  
+1. Click **Export**.  
+2. Select your preferred format:  
+   - **CSV**  
+   - **Excel Spreadsheet**  
 
-#### How to add a row
+---  
 
-1. Click on Add Row
-2. Click on Save
+### **3. Dashboards**  
+#### **Creating a Dashboard**  
+1. Click **Add Dashboard**.  
+2. Enter a name (if prompted).  
+3. Click **Create**.  
 
-#### How to export a table
+#### **Adding Charts**  
+1. Select the target dashboard.  
+2. Click **Edit**.  
+3. Click **+ (Add Chart)**.  
+4. Configure the chart by specifying:  
+   - **Name**  
+   - **Chart Type**  
+   - **Source Table**  
+5. Click **Save** to apply changes.  
 
-1. Click on export as CSV or Export as Excel Spreadsheet
+#### **Configuring Chart Axes**  
+1. Click **Edit** on the desired chart.  
+2. Click **Add Axis**.  
+3. Define the axis properties:  
+   - **Field**  
+   - **Axis Type**  
+   - **Aggregation Method** (if applicable)  
+4. Click **Save** to confirm.  
 
-### Dashboards
+---  
 
-#### How to create a Dashboard 
-1. Click on Add dashboard 
-2. Click on Create 
+### **Notes**  
+- For troubleshooting or additional assistance, contact chronicleteam@.  
+- Ensure all unsaved changes are confirmed before exiting the system.  
 
-#### How to add charts
-
-1. Select your Dashboard
-2. Click on Edit
-3. Click on + 
-4. Select a name for your chart
-5. Select the type of chart 
-6. Select the table you want to read from
-
-#### How to add axis
-
-1. Click Edit on your chart
-2. Click on Add Axis
-3. Select your field
-4. Select the kind of the axis
-5. Select the aggregate
-6. Click on save
 
