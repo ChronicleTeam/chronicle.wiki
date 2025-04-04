@@ -18,8 +18,8 @@ The frontend code has the following structure (most lowest-level files omitted f
   - `routes/`: Website URL routes.
     - `login/`, `logout/`, `register/`: User authentication pages.
     - `(authGuarded)/`: Remaining pages, requires authentication.
-      - `tables/`: Pages for data management.
-      - `dashboards/`: Pages for dashboard management.
+      - `tables/`: Page for data management.
+      - `dashboards/`: Page for dashboard management.
       - `+page.svelte`: Home page.
       - `+layout.svelte`: shared page layout
   - `app.html`, `app.css`, `app.d.ts`: Top-level Svelte application.
