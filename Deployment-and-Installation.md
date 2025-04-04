@@ -23,7 +23,12 @@ https://nodejs.org/en/download
 docker compose up
 ```
 
-### Run backend
+### Run back-end
+```bash
+cd backend
+```
+
+
 ```bash
 echo 'TEST_USERNAME="test@example.com"
 TEST_PASSWORD="test123"
@@ -31,6 +36,34 @@ ALLOWED_ORIGIN="http://localhost:5173"
 DATABASE_URL="postgresql://chronicle:password@localhost/chronicle"
 ' > Secrets.dev.env
 ```
+
+```bash
+shuttle run
+```
+
+### Run front-end
+```bash
+cd frontend
+```
+
+```bash
+echo 'PUBLIC_API_URL=http://localhost:8000' > .env
+```
+
+```bash
+npm dev run
+```
+
+### Open application
+
+Visit http://localhost:8000
+
+Enter login credentials:
+
+email: test@example.com
+
+password: test123
+
 
 
 ## CI/CD Workflow
