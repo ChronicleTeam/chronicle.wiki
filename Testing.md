@@ -6,11 +6,11 @@
 Currently, our plan involves the use of the following tools to test the code:
 
 **Backend**
-- (cargo test)[https://doc.rust-lang.org/cargo/guide/tests.html]
+- [cargo test](https://doc.rust-lang.org/cargo/guide/tests.html)
 
 **Frontend**
-- (Vitest)[https://vitest.dev/]
-- (Selenium)[https://www.selenium.dev/]
+- [Vitest](https://vitest.dev/)
+- [Selenium](https://www.selenium.dev/)
 
 ## Test Cases & Results
 **TBD**
