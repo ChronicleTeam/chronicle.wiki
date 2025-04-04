@@ -7,25 +7,22 @@ TODO: Rémi
 ### Backend
 
 ### Frontend
-```
-/
-|- static/ # staticly served files
-|- src/ # source code
-|  |- lib/ # utility code
-|  |  |- api/ # api-related code
-|  |  |- components/ # reusable Svelte components
-|  |  |- types/ # TypeScript type definitions
-|  |- routes/ # web routes
-|  |  |- login,logout,register/ # user auth pages
-|  |  |- (authGuarded)/ # pages that require authentication
-|  |  |  |- tables/ # the data management page
-|  |  |  |- dashboards/ # the dashboard/canvas management page
-|  |  |- +page.svelte # home page
-|  |  |- +layout.svelte # shared page layout
-|  |- app.html,app.css,app.d.ts # Top-level Svelte app
-|- ... # config files
-```
 
+- `static/`: Staticly served files.
+- `src/`: Application source code.
+  - `lib/`: Utility code.
+    - `api/`: API interaction.
+    - `components/`: Reusable Svelte UI components.
+    - `types/`; Model type definitions.
+  - `routes/`: Website URL routes.
+    - `login/`, `logout/`, `register/`: User authentication pages.
+    - `(authGuarded)/`: Remaining pages, requires authentication.
+      - `tables/`: Pages for data management.
+      - `dashboards/`: Pages for dashboard management.
+      - `+page.svelte`: Home page.
+      - `+layout.svelte`: shared page layout
+  - `app.html`, `app.css`, `app.d.ts`: Top-level Svelte application.
+- `*`: Configuration files.
 
 
 ## Key Features & Modules
