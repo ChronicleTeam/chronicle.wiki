@@ -89,7 +89,37 @@ Each route has a `+page.svelte` and an optional `+layout.svelte` file which Svel
 The `lib/` folder structure does not influence SvelteKit's filesystem-based routing. It is instead organized by purpose. The `api/` folder provides an abstraction layer to make API requests, the `components/` folder holds shared svelte components, the `types/` folder holds TypeScript type definitions, and the `user.svelte.ts` file holds user-related logic. This code is used by webpages in the `routes/` directory. 
 
 
-
-
 ## Key Features & Modules
+
+
+### Data management
+
+The feature allows users to manage data in tabular format. Users can create tables, fields, and entries. Each field has a defined type, ensuring data integrity, and tables can easily be imported and exported in common file formats. Moreover, sub-tables can be created to represent a collection associated to a single entry.
+
+#### Entites:
+
+- **Table**
+  - Name
+  - Description
+
+Represents the a table with all of its fields, entries, and sub-tables.
+
+- **Field**
+  - Name
+  - Type
+  - Options
+
+Represents a field or column in a table. Some extra option can be configured depending on the field type.
+
+- **Entry**
+  - Cells
+
+Represent an entry or row in a table. The exact type of each cell depends on the table's fields.
+
+**Operations**
+
+
+
+### Dashboard canvas
+
 
