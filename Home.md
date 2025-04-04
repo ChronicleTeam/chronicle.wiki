@@ -44,10 +44,7 @@ Our plan for the second semester are to complete the following tasks:
 ## Remaining issues
 
 These are the issues that remain to be fixed:
-- Field type conversion causes error sometimes.
 - Deleting users not implemented.
-- Deleteting table with linked charts not implemented.
 - Dashboard grid canvas is unfinished.
-- Axis creation is not tested enough.
 - Excel export should allow users to provide an existing worksheet.
 - Unable to change UI deployment URL when using the Vercel GitHub action.
