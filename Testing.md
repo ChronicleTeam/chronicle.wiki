@@ -12,5 +12,7 @@ Currently, our plan involves the use of the following tools to test the code:
 - [Vitest](https://vitest.dev/)
 - [Selenium](https://www.selenium.dev/)
 
+Unit tests will be created to ensure system quality and correctness. Selenium will be used to further test the Frontend.
+
 ## Test Cases & Results
 **TBD**
