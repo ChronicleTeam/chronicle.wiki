@@ -46,7 +46,7 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 ### **3. Dashboards**  
 #### **Creating a Dashboard**  
 1. Click **Add Dashboard**.  
-2. Enter a name (if prompted).  
+2. Enter a name.  
 3. Click **Create**.  
 
 #### **Adding Charts**  
