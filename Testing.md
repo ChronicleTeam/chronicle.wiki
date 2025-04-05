@@ -16,4 +16,6 @@ Currently, our plan involves the use of the following tools to test the code:
 Unit tests will be created to ensure system quality and correctness. Selenium will be used to further test the Frontend.
 
 ## Test Cases & Results
-**TBD**
+Test cases will be documented once the testing strategy will be finalized.
+
+Test results will be documented once the testing strategy will be put into effect.
