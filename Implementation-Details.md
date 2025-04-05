@@ -95,6 +95,8 @@ The `lib/` folder structure does not influence SvelteKit's filesystem-based rout
 
 The feature allows users to manage data in tabular format. Users can create tables, fields, and entries. Each field has a defined type, ensuring data integrity, and tables can easily be imported and exported in common file formats. Moreover, sub-tables can be created to represent a collection associated to a single entry.
 
+> :warning: Data sharing features unfinished
+
 #### Entites:
 
 - **Table**
@@ -132,4 +134,35 @@ Represent an entry or row in a table. The exact type of each cell depends on the
 
 ### Dashboard canvas
 
+This feature allows users to create dashboards containing charts, which visualize data from user tables. Charts are composed of axes, which can represent the X and Y axis, labels, colors, and more. Axes can optionally be aggregates and use a table's field as a data source. The dashboard canvas also allows users to resize and position the charts to create a visually appeallign dashboard.
 
+> :warning: Dashboard sharing features unfinished
+
+#### Entites:
+
+- **Dashboard**
+  - Name
+  - Description
+
+Represents the a dashboard which can contain multiple charts.
+
+- **Chart**
+  - Name
+  - Type
+
+Represents a chart in a table with a specific chart type.
+
+- **Axis**
+  - Type
+  - Aggregate (optional)
+
+Represents an axis in a chart with a specific axis type and can optionally have an aggregate function.
+
+**Operations**
+
+- Create/Update/Delete for
+  - Dashboards
+  - Charts
+- Get all user dashboards
+- Get dashboard charts
+- Set a chart's axes.
