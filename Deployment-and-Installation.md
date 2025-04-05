@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-**For local development**
+> **For local development**
 
 ### Install Rust
 
