@@ -101,8 +101,9 @@ The feature allows users to manage data in tabular format. Users can create tabl
 - **Table**
   - Name
   - Description
+  - Parent table (optional)
 
-Represents the a table with all of its fields, entries, and sub-tables.
+Represents the a table with all of its fields, entries, and child tables.
 
 - **Field**
   - Name
@@ -118,7 +119,17 @@ Represent an entry or row in a table. The exact type of each cell depends on the
 
 **Operations**
 
-
+- Create/Update/Delete for
+  - Tables
+  - Fields
+  - Entries
+- Get all user tables
+- Get table fields
+- Set table fields order
+- Get table children
+- Get a table's fields, entries and child tables
+- Import a table from CSV or Excel
+- Export a table to CSV or Excel
 
 ### Dashboard canvas
 
