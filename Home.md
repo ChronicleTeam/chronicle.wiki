@@ -1,5 +1,15 @@
 # Project Summary
 
+    A summary wiki page explaining:
+        How each member contributed (a table works).
+        Summary of issues you have had to consider and resolve
+        Estimated time spent by each team member. Create a table and put individual contributions and time spent.
+        A list of all documents produced in the Wiki (with links).
+        Have you achieved what you planned for the first semester?
+        What is your plan for the second semester (one paragraph). 
+
+
+
 ## Contributions
 
 
@@ -9,6 +19,35 @@
 | Madeline Orr   | Initial architecture, back-end (user management)                |                 |
 | Jeremy Dufour  | UI design and front-end (user tables, dashboards), testing      | 10 hours/week   |
 | Baba Ly        | Front-end (home page, user table import/export), meeting notes  | 5 hours/week    |
+
+
+## Issues encountered
+
+Here is a list of each issue we've encountered and how we fixed them:
+
+-
+
+
+
+These are the issues that remain to be fixed:
+- Deleting users not implemented.
+- Dashboard grid canvas is unfinished.
+- Excel export should allow users to provide an existing worksheet.
+- Unable to change UI deployment URL when using the Vercel GitHub action.
+
+## Wiki documents
+
+- [Home page](Home.md)
+- [Client Meetings](Client-Meetings.md)
+- [Deployement and Installation](Deployment-and-Installation.md)
+- [Design Specifications](Design-Specifications.md)
+- [Implementation-Details](Implementation-Details.md)
+- [System Architecture](System-Architecture.md)
+- [System Requirements](System-Requirements.md)
+- [Testing](Testing.md)
+- [User Guide](User-Guide.md)
+- [References](References.md)
+- [Project Proposal](Project-Proposal-(OLD).md)
 
 ## Plan reflection
 
@@ -40,11 +79,3 @@ Our plan for the second semester are to complete the following tasks:
   - Setting disk usage limits
   - Managing user ressources
 - Integration and deployment for client organization
-
-## Remaining issues
-
-These are the issues that remain to be fixed:
-- Deleting users not implemented.
-- Dashboard grid canvas is unfinished.
-- Excel export should allow users to provide an existing worksheet.
-- Unable to change UI deployment URL when using the Vercel GitHub action.
