@@ -25,15 +25,16 @@
 
 Here is a list of each issue we've encountered and how we fixed them:
 
--
+**Child table design and implementation**
+
+We had some initial trouble designing the data structures and database schema to allow users to create child tables. we initially though about creating a recursive data structure where a field can refer to a another table. We decided against it and instead, each table has an optional parent ID. Child tables are identical to regular tables except that they contain a reference to an entry in the parent table. This made it so almost no API changes were necessary.
 
 
+**Charts and axis creation API**
 
-These are the issues that remain to be fixed:
-- Deleting users not implemented.
-- Dashboard grid canvas is unfinished.
-- Excel export should allow users to provide an existing worksheet.
-- Unable to change UI deployment URL when using the Vercel GitHub action.
+Designing the chart and axis creation API was challenging because we wanted a generic API that applies to all different chart types. So, we took inspiration from Tableau software and decided to represent every kind of data visualisation as a list of axes. Each axis refers to a field in a table and can optionally have an aggregate function. This made creating the dynamic SQL view for the chart simple. We also assign an axis type for each axis for the front-end to know how do build the chart (e.g. x and y axis, label, tooltip, etc).
+
+
 
 ## Wiki documents
 
