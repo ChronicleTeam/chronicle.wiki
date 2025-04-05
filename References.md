@@ -15,6 +15,7 @@
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/)
 - [Vercel](https://vercel.com/)
+- [Chart.js](https://www.chartjs.org/)
 
 ## Contributors 
 
