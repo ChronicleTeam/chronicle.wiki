@@ -41,7 +41,6 @@ All functions include the following in their signature:
   sqlx::Result<*something*>
   ```
 
-
  `io/` is responsible for import/export functions for user tables and charts. For imports, functions take a reader and return a DTO. For exports, functions borrow a mutable writer and take a DTO and don't return anything. 
 
 `model/` is responsible for defining the types modeling the database entites, responses, and requests. Response types implement `serde::Serialize`,requests types implement `serde::Deserialize`, and database entities implement `sqlx::FromRow` or `sqlx::Type`.
