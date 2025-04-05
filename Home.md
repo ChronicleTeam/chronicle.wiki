@@ -35,9 +35,11 @@ We had some initial trouble designing the data structures and database schema to
 Designing the chart and axis creation API was challenging because we wanted a generic API that applies to all different chart types. So, we took inspiration from Tableau software and decided to represent every kind of data visualisation as a list of axes. Each axis refers to a field in a table and can optionally have an aggregate function. This made creating the dynamic SQL view for the chart simple. We also assign an axis type for each axis for the front-end to know how do build the chart (e.g. x and y axis, label, tooltip, etc).
 
 ** Field Kind Editing **
+
 When implementing the Field kind editor, where users are able to change certain field parameters like the range of acceptable values, chronicle needed to dynamically change the number and types of inputs depending on the type of field being edited. For example, an Integer field would need two number inputs to set a range, while the Text Field only needs a checkbox-type input to indicate whether it is required. To solve this, a custom component, VariableInput, was built. Alongside a new InputParameter type, it allowed Chronicle to change the inputs on display based on the current state of the fields.
 
 ** Field edit summary **
+
 One goal for the field editor was to provide an overview of all changes made to the fields to the user before confirming their changes. Creating and maintaining such a list over the course of the editing session manually would have been a nightmare to debug, as users make and undo changes at will. Instead, Svelte's `$derived` was leveraged. When the field editor first starts up, it imports the table as it is stored in the backend. This table is subsequently copied, and this copy is what gets modified by the user during the editing session. `$derived` values are then used to determine the difference between the old table and the new table as the reactive states are updated. In this way, changes are tracked automatically, and can then be converted to a human-readable format when necessary.
 
 
