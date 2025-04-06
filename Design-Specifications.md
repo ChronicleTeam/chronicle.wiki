@@ -50,6 +50,45 @@ erDiagram
 
 ## API Endpoints
 
+- `/api`: Root API path.
+  - `/login` `GET`:Login user.
+  - `/logout` `GET`: Logout user.
+  - `/user` `GET`: Get currently logged in user.
+  - `/users` `POST`: (Admin) Create an application user.
+  - `/tables`: Routes for managing user tables.
+    - `/` `POST`: Create a table.
+    - `/` `GET`: Get all tables of the user.
+    - `/{table-id}` `PATCH`: Update the table metadata.
+    - `/{table-id}` `DELETE`: Delete the table and all sub-ressources.
+    - `/{table-id}/children` `GET`: Get the table's child tables.
+    - `/{table-id}/data` `GET`: Get the table, its fields, its entries, and its child tables.
+    - `/excel` `POST`: Import a table from Excel.
+    - `/{table-id}/excel` `POST`: Export a table to Excel.
+    - `/csv` `POST`: Import a table from CSV.
+    - `/{table-id}/csv` `POST`: Export a table to CSV.
+    - `/{table-id}/fields`: Routes for managing table fields.
+      - `/` `POST`: Create a field.
+      - `/` `GET`: Get all fields of the table.
+      - `/{field-id}` `PATCH`: Update the field metadata.
+      - `/{field-id}` `DELETE`: Delete the field and all sub-ressources.
+      - `/order` `PATCH`: Set the order of the table's fields.
+    - `/tables/{table-id}/entries`: Routes for managing table entries.
+      - `/` `POST`: Create an entry.
+      - `/{entry-id}` `PATCH`: Update the entry.
+      - `/{entry-id}` `DELETE`: Delete the entry.
+  - `/dashboards`: Routes for managing user dashboards.
+    - `/` `POST`: Create a dashboard.
+    - `/` `GET`: Get all dashboards of the user.
+    - `/{dashboard-id}` `PATCH`: Update the dashboard metadata.
+    - `/{dashboard-id}` `DELETE`: Delete the dasboard and all sub-ressources.
+    - `/{dashboard-id}/charts`: Routes for managing charts.
+      - `/` `POST`: Create a chart.
+      - `/` `GET`: Get all charts of the dashboard.
+      - `/{chart-id}` `PATCH`: Update the chart metadata.
+      - `/{chart-id}` `DELETE`: Delete the chart all sub-ressources.
+      - `/{chart-id}/data` `GET`: Get the chart's metadata, axes metadata, and data points.
+      - `/{chart-id}/axes`: Routes for managing axes.
+        - `/` `PUT`: Set the axes of a chart.
 
 
 ## UI/UX Design
