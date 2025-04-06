@@ -16,7 +16,7 @@
 | Member         | Contributions                                                   | Time (11 weeks) |
 | -------------- | --------------------------------------------------------------- | --------------- |
 | Rémi Gros-Jean | Project manager, back-end (user tables, dashboards), deployment | 10 hours/week   |
-| Madeline Orr   | Initial architecture, back-end (user management)                |                 |
+| Madeline Orr   | Initial architecture, back-end (user management)                | 4 hours/week    |
 | Jeremy Dufour  | UI design and front-end (user tables, dashboards), testing      | 10 hours/week   |
 | Baba Ly        | Front-end (home page, user table import/export), meeting notes  | 5 hours/week    |
 
