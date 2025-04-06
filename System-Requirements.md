@@ -1,5 +1,3 @@
-TODO: Baba
-
 # System Requirements
 **Priorities**
 

@@ -49,7 +49,8 @@ erDiagram
 ```
 
 ## API Endpoints
-TODO: Rémi
+
+
 
 ## UI/UX Design
 One major part of fulfilling Chronicle's goal to make data analysis simpler is to make an easy-to-use interface. With that in mind, the top priority when designing the UI is to not overwhelm the user. To accomplish this, functionality is split across multiple screens each accessible by buttons in plain sight. Wherever feasible, type-specific input fields are used as passive input validation. 
