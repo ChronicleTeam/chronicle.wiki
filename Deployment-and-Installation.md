@@ -64,7 +64,7 @@ email: test@example.com
 
 password: test123
 
-
-
 ## CI/CD Workflow
+
+We use two GitHub actions to perform CI/CD. Whenever we push or merge to the main branch, the actions with trigger a deployement to Vercel and Shuttle.
 
