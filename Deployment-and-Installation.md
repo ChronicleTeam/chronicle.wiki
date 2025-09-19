@@ -9,11 +9,6 @@
 
 https://www.rust-lang.org/tools/install
 
-
-#### Install Shuttle
-
-https://docs.shuttle.dev/getting-started/installation
-
 #### Install Node.js
 
 https://nodejs.org/en/download
@@ -26,26 +21,23 @@ docker compose up
 > [!IMPORTANT]
 > You may need to run this command with elevated privileges.
 
-### Run Server
+### Run Back-end
 From project root:
 ```bash
 cd backend
 ```
 
-#### Add Temporary Login Credentials
+Setup environment variables:
 ```bash
-echo 'TEST_USERNAME="test@example.com"
-TEST_PASSWORD="test123"
-ALLOWED_ORIGIN="http://localhost:5173"
-DATABASE_URL="postgresql://chronicle:password@localhost/chronicle"
-' > Secrets.dev.env
+cp example.env .env
 ```
 
+Run web server:
 ```bash
-shuttle run
+cargo run --release
 ```
 
-### Run Webserver
+### Run Front-end
 From project root:
 ```bash
 cd frontend
@@ -71,5 +63,5 @@ password: `test123`
 
 ## CI/CD Workflow
 
-We use two GitHub actions to perform CI/CD. Whenever we push or merge to the main branch, GitHub Actions trigger a deployment to Vercel and Shuttle.
+TODO
 
