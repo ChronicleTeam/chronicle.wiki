@@ -1,34 +1,38 @@
 # Deployment & Installation
 
 ## Setup Instructions
+### Dependencies:
 
-> **For local development**
+> **For local development only**
 
-### Install Rust
+#### Install Rust
 
 https://www.rust-lang.org/tools/install
 
 
-### Install Shuttle
+#### Install Shuttle
 
 https://docs.shuttle.dev/getting-started/installation
 
-### Install Node.js
+#### Install Node.js
 
 https://nodejs.org/en/download
 
-### Run database
-
+### Run Database
+From project root:
 ```bash
 docker compose up
 ```
+> [!IMPORTANT]
+> You may need to run this command with elevated privileges.
 
-### Run back-end
+### Run Server
+From project root:
 ```bash
 cd backend
 ```
 
-
+#### Add Temporary Login Credentials
 ```bash
 echo 'TEST_USERNAME="test@example.com"
 TEST_PASSWORD="test123"
@@ -41,7 +45,8 @@ DATABASE_URL="postgresql://chronicle:password@localhost/chronicle"
 shuttle run
 ```
 
-### Run front-end
+### Run Webserver
+From project root:
 ```bash
 cd frontend
 ```
@@ -54,17 +59,17 @@ echo 'PUBLIC_API_URL=http://localhost:8000' > .env
 npm dev run
 ```
 
-### Open application
+### Open Application
 
-Visit http://localhost:8000
+Visit `http://localhost:8000`
 
-Enter login credentials:
+#### Enter Login Credentials:
 
-email: test@example.com
+email: `test@example.com`
 
-password: test123
+password: `test123`
 
 ## CI/CD Workflow
 
-We use two GitHub actions to perform CI/CD. Whenever we push or merge to the main branch, the actions with trigger a deployement to Vercel and Shuttle.
+We use two GitHub actions to perform CI/CD. Whenever we push or merge to the main branch, GitHub Actions trigger a deployment to Vercel and Shuttle.
 
