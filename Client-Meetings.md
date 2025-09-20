@@ -1,4 +1,15 @@
 # Client Meetings
+## September 11
+
+
+### Key points discussed:
+- Reviewed the semester plans. 
+- Confirmed if the client had any changes of mind regarding project direction. 
+- Presented proposed new features (import/export functionality). 
+- Discussed deployment options 
+### Decisions/Agreements: 
+- We will start by using GCP free trial services for deployment. 
+- Re-evaluate later to determine if the application can be hosted on the shared Public Service Canada server.
 
 ## March 12
 
