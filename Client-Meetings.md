@@ -1,4 +1,13 @@
 # Client Meetings
+## October 20 
+
+### Key points discussed:
+- Demonstrated the updated application to the client, highlighting the new user interface** and **recently added features.
+- Dashboard Export:Client confirmed that exporting dashboards to PNG is not required.
+- New Features:Reviewed all new functionalities. Client is satisfied with the changes.
+- User Management: Client agreed that the admin should handle the creation of user accounts going forward.
+- Client approved the current state of the application and is comfortable with the team's proposed workflow.
+
 ## September 11
 
 
