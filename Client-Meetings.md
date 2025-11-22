@@ -1,4 +1,12 @@
 # Client Meetings
+## November 17
+### Key points discussed:
+- Discussed the plan for the rest of the semester.
+- Demonstrated the new access management feature.
+- The client is satisfied with the access management feature.
+- The client raised a concern about filtering tables.
+- It was decided to add the table filter only if time permits, as it is a low priority.
+
 ## October 20 
 
 ### Key points discussed:
