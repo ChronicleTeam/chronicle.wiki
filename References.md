@@ -5,7 +5,7 @@
 - [Rust](https://www.rust-lang.org/)
 - [Axum](https://github.com/tokio-rs/axum)
 - [SQLx](https://github.com/launchbadge/sqlx)
-- [Shuttle](https://www.shuttle.dev/)
+- [PostgreSQL](https://www.postgresql.org/)
 
 **Frontend**
 - [Node.js](https://nodejs.org/en)
@@ -14,7 +14,6 @@
 - [TailwindCSS](https://v3.tailwindcss.com/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/)
-- [Vercel](https://vercel.com/)
 - [Chart.js](https://www.chartjs.org/)
 
 ## Contributors 

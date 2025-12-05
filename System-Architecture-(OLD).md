@@ -9,7 +9,7 @@ Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Mu
 Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s Modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) for styling comprises Chronicle's front-end.
 
 ### Backend
-Chronicle's backend is a standard [REST API](https://en.wikipedia.org/wiki/REST) using a [Rust](https://www.rust-lang.org/)-based web framework known as [Axum](https://github.com/tokio-rs/axum) serves as the core of Chronicle's backend. [Shuttle](https://www.shuttle.dev/) is another key component of our backend strategy, as it is used to manage secrets and provision the database. 
+Chronicle's backend is a standard [REST API](https://en.wikipedia.org/wiki/REST) made using the [Rust](https://www.rust-lang.org/) web framework [Axum](https://github.com/tokio-rs/axum). 
 
 The API is segmented into individual modules based on the relevant system components it touches. 
 - All API routes exist within the `routes` module/subdirectory.

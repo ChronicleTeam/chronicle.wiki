@@ -1,17 +1,15 @@
 # Design
 
-## Architecture
+## High-Level Design TODO
+Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture). The database is responsible for the persistence of user data. The backend interacts with the database and is responsible for implementing the buisness logic. The frontend interacts with the backend and is responsible for receiving user inputs and displaying user data.
 
-Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture) for its architecture. 
 
-## Key Features
+### Key Features
 
-### Data management
-
+#### Data management
 The feature allows users to manage data in tabular format. Users can create tables, fields, and entries. Each field has a defined type, ensuring data integrity, and tables can easily be imported and exported in common file formats. Moreover, sub-tables can be created to represent a collection associated to a single entry.
 
-#### Entites
-
+##### Entites
 - **Table**
   - Name
   - Description
@@ -21,10 +19,10 @@ Represents the a table with all of its fields, entries, and child tables.
 
 - **Field**
   - Name
-  - Type
+  - Kind
   - Options
 
-Represents a field or column in a table. Some extra option can be configured depending on the field type.
+Represents a field or column in a table. Some extra option can be configured depending on the field kind.
 
 - **Entry**
   - Cells
@@ -32,7 +30,6 @@ Represents a field or column in a table. Some extra option can be configured dep
 Represent a row in a table. The exact type of each cell depends on the table's fields.
 
 **Operations**
-
 - Create/Update/Delete for
   - Tables
   - Fields
@@ -45,12 +42,10 @@ Represent a row in a table. The exact type of each cell depends on the table's f
 - Import a table from CSV or Excel
 - Export a table to CSV or Excel
 
-### Dashboard canvas
+#### Data visualization
+This feature allows users to create dashboards containing charts, which visualize data from user tables. Charts are composed of axes, which can represent the X and Y axis, labels, colors, and more. Axes can optionally be aggregates and use a table's field as a data source. The dashboard also allows users to resize and position the charts to create a visually appeallign dashboard.
 
-This feature allows users to create dashboards containing charts, which visualize data from user tables. Charts are composed of axes, which can represent the X and Y axis, labels, colors, and more. Axes can optionally be aggregates and use a table's field as a data source. The dashboard canvas also allows users to resize and position the charts to create a visually appeallign dashboard.
-
-#### Entites
-
+##### Entites
 - **Dashboard**
   - Name
   - Description
@@ -59,18 +54,17 @@ Represents the a dashboard which can contain multiple charts.
 
 - **Chart**
   - Name
-  - Type
+  - Kind
 
-Represents a chart in a table with a specific chart type.
+Represents a chart in a table with a specific chart kind.
 
 - **Axis**
-  - Type
+  - Kind
   - Aggregate (optional)
 
-Represents an axis in a chart with a specific axis type and can optionally have an aggregate function.
+Represents an axis in a chart with a specific axis kind and can optionally have an aggregate function.
 
 **Operations**
-
 - Create/Update/Delete for
   - Dashboards
   - Charts
@@ -79,8 +73,7 @@ Represents an axis in a chart with a specific axis type and can optionally have 
 - Get a chart and its axes and data points
 - Set a chart's axes
 
-### Access control and management
-
+#### Access control and management
 This feature allows users to share access their ressources with other users. Resources are either dashboards or tables, and they have three different access roles:
 - Viewer: Can view all the content of the resource.
 - Editor: Can perform create/update/delete operations on the resource's content.
@@ -88,8 +81,7 @@ This feature allows users to share access their ressources with other users. Res
 
 Each role has the same priviledges as all previous roles. The "content" of the resource refers to the table entries or the dashboard charts and axes.
 
-#### Entities
-
+##### Entities
 - **Access**
   - Resource Reference
   - User Reference
@@ -102,12 +94,10 @@ Each role has the same priviledges as all previous roles. The "content" of the r
 
 By default, resources created by users will grant them the Owner role. Each resource will have at least one owner.
 
-### User management
-
+#### User management
 This feature is restricted to admin users. One such user is always present in the system. Admin can manage user accounts.
 
-#### Entities
-
+##### Entities
 - **User**
   - Username
   - Password Hash
@@ -120,12 +110,9 @@ Usernames are unique across the system. The password hash is used to verify user
 - Create/Update/Delete user
 - Get all users
 
-### User authentication
-
+#### User authentication
 This feature provides login/logout features for user sessions. Upon login, users receive a session cookie which is used on subsequent requests. This cookie expires after a certain time or upon logout.
 
-
-## High-Level Design TODO
 
 ### UI/UX TODO
 One major part of fulfilling Chronicle's goal to make data analysis simpler is to make an easy-to-use interface. With that in mind, the top priority when designing the UI is to not overwhelm the user. To accomplish this, functionality is split across multiple screens each accessible by buttons in plain sight. Wherever feasible, type-specific input fields are used as passive input validation. 
@@ -137,8 +124,10 @@ The UI mockups for the data management side of the app can be found in the [Data
 
 ## Low-Level Design
 
-### Back-end
-The back-end code has the following file structure:
+### Backend
+Chronicle's backend is a standard REST API made using the [Rust](https://www.rust-lang.org/) web framework [Axum](https://github.com/tokio-rs/axum). 
+
+The backend code has the following file structure:
 
 - `migrations/`: Database SQL schema
 - `src/`: Application source code
@@ -161,11 +150,11 @@ The back-end code has the following file structure:
     - `charts.rs`: Charts visualizing data from user tables
     - `axes.rs`: Axes within a chart defining the data being visualized
   - `<module>/users.rs`: User management and login/logout
-  - `<module>/access.rs`: User access control managment
+  - `<module>/access.rs`: User access control management
 - `Cargo.toml`: Depedencies
 
 
-The back-end is seperated into four distinct module with different responsabilities.
+The backend is seperated into four distinct module with different responsabilities.
 
 `db` is responsible for all database queries and interactions. The module defines functions to manipulate and read from the database. 
 
@@ -202,8 +191,15 @@ As for the return data:
 - `ApiResult<Json<...>>`: Return JSON data or API error.
 - `ApiResult<Vec<u8>>`: Return raw bytes or API error.
 
+Documentation code and testing code is put into submodules named `docs` and `test` respectively inside each file.
 
-### Front-end TODO
+#### Database
+
+The application's database is a PostgreSQL instance. 
+
+### Frontend TODO
+Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) for styling.
+
 The front-end code has the following file structure:
 
 - `static/`: Staticly served files.
