@@ -168,7 +168,4 @@ email: Previously set in `values.tfvars`
 
 password: Go to **Secret Manager** to view the admin password
 
-## CI/CD
-
-TODO
-
+## 

@@ -26,7 +26,7 @@ We had some initial trouble designing the data structures and database schema to
 
 Designing the chart and axis creation API was challenging because we wanted a generic API that applies to all different chart types. So, we took inspiration from Tableau software and decided to represent every kind of data visualisation as a list of axes. Each axis refers to a field in a table and can optionally have an aggregate function. This made creating the dynamic SQL view for the chart simple. We also assign an axis type for each axis for the front-end to know how do build the chart (e.g. x and y axis, label, tooltip, etc).
 
-**Field Kind Editing**
+**Field kind editing**
 
 When implementing the Field kind editor, where users are able to change certain field parameters like the range of acceptable values, chronicle needed to dynamically change the number and types of inputs depending on the type of field being edited. For example, an Integer field would need two number inputs to set a range, while the Text Field only needs a checkbox-type input to indicate whether it is required. To solve this, a custom component, VariableInput, was built. Alongside a new InputParameter type, it allowed Chronicle to change the inputs on display based on the current state of the fields.
 
@@ -37,20 +37,20 @@ One goal for the field editor was to provide an overview of all changes made to 
 ### Work completed
 
 For the first semester, we have completed everything we planned to include in our MVP:
-- UI and functionality for the following
-  - User table management
+- Features
+  - Data management
      - CRUD for tables, fields, and entries
      - Field types: text, integer, decimal, money, progress, datetime, web link, checkbox, ennumeration 
      - Field type conversion
      - Import/export for CSV and Excel
      - Sub-tables
-  - Dashboard management
+  - Data visualization
      - CRUD for dashboards, charts, and axes
      - Chart types: bar, line, table
      - Axis aggregates: sum, average, min, max, count
      - Axis types: x, y, label, detail
      - Chart generation
-  - User authentication and authorization
+  - User authentication
 - Back-end and front-end remote deployement using managed services
 
 Our plan for the second semester are to complete the following tasks:
@@ -67,10 +67,35 @@ Our plan for the second semester are to complete the following tasks:
 
 ## Second semester
 
-
 ### Challenges TODO
 
-### Work completed TODO
+**Testing dynamic SQL**
+
+Chronicle's backend features dynamic SQL queries that change structure depedending on user input. These queries were difficult to verify and were the greatest source of bugs. Additionally, these queries accomodate many different data types depending on field kinds and axis aggregates, which makes testing all combinations and edge cases unreasonable.
+
+**Testing coverage**
+
+Chronicle has a high flexibility in user inputs which allows for many possible combinations. For instance, users may attempt operations with an invalid access role or may create tables with different combinations of fields. This necessitates testing many scenarios and edge cases and results in a time consuming effort to achieve a satifying coverage.
+
+### Work completed
+
+For the second semester, we completed our main tasks and features:
+- Features:
+  - Table and dashboard sharing with access control
+  - User management by admin users
+- UI design enhancements
+- Deployment on GCP
+- CI/CD pipeline
+- Near complete backend testing coverage
+- Frontend testing coverage of critical features
+- Backend OpenAPI documentation
+
+Here's what we did not have the time or resources to do:
+- Features:
+  - Filtering table data
+  - Sorting table columns
+- Client on-site deployment
+- Gather comprehensive user feedback
 
 ## Lessons Learned
 
