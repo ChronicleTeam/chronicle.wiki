@@ -103,6 +103,10 @@ The following command may be used to generate it:
 head -c 256 /dev/urandom | base64 -w 0
 ```
 
+`frontend-urls`
+
+Set this to a single whitespace
+
 ### Create image repository
 
 Got to **Artifacts Registry** and create a repository named `chronicle` with Docker format.
@@ -148,7 +152,21 @@ terraform apply --var-file values.tfvars
 
 This may take several minutes.
 
-The output will show the application URLs.
+The output will show the application URLs. Copy these to replace the `backend.allowed_origin` value. For example:
+```
+backend = {
+  ...
+  allowed_origin = [
+    "https://chronicle-XXXXXXXX.run.app",
+    "https://chronicle-ABCD.a.run.app",
+  ]
+}
+```
+
+Then re-apply the Terraform
+```
+terraform apply --var-file values.tfvars
+```
 
 ### View services
 
@@ -168,4 +186,3 @@ email: Previously set in `values.tfvars`
 
 password: Go to **Secret Manager** to view the admin password
 
-## 
