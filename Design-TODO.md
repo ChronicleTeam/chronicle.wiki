@@ -122,7 +122,7 @@ Usernames are unique across the system. The password hash is used to verify user
 
 ### User authentication
 
-This feature provides login/logout features for user sessions. Upon login, users receive a session token which is used on subsequent requests. This token expires after a certain time or upon logout.
+This feature provides login/logout features for user sessions. Upon login, users receive a session cookie which is used on subsequent requests. This cookie expires after a certain time or upon logout.
 
 
 ## High-Level Design TODO
