@@ -10,6 +10,8 @@
 
 
 ## Functional Requirements
+
+### Data management
 ***
 Chronicle must support creating, updating, and deleting user tables.
 
@@ -55,6 +57,7 @@ Chronicle must be able to export data tables to CSV and Excel file formats.
 
 **Priority:** 3
 
+### Data visualization
 ***
 Chronicle must support creating, updating, and deleting dashboards.
 
@@ -132,13 +135,14 @@ Chronicle charts shall allow the option to filter axes using the following field
 
 **Priority:** 2
 
+### Access control
 ***
 Chronicle data tables must be shareable with other users in the system.
 
 **Priority:** 4
 
 ***
-Chronicle shared data tables must have the following access rights: Editor, Viewer 
+Chronicle shared data tables must have the following access rights: Owner, Editor, Viewer 
 
 **Priority:** 3
 
@@ -148,7 +152,7 @@ Chronicle dashboards must be shareable with other users in the system.
 **Priority:** 4
 
 ***
-Chronicle shared dashboards must have the following access rights: Editor, Viewer 
+Chronicle shared dashboards must have the following access rights: Owner, Editor, Viewer 
 
 **Priority:** 3
 
@@ -165,13 +169,12 @@ The system shall be accessible only to autheticated users.
 **Priority:** 3
 
 ***
-The system shall not authorize Normal users to modify the ressources of other users unless granted explicit access via the sharing features.
+The system shall not authorize non-admin users to modify the ressources of other users unless granted explicit access via the sharing features.
 
 **Priority:** 3
 
-
 ***
-The system shall authorize Administrator users to modify user accounts and their ressources.
+The system shall authorize admin users to modify user accounts and their ressources.
 
 **Priority:** 2
 

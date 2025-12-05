@@ -1,5 +1,7 @@
 # Design Specifications
 
+> Merge this page with [Design](Design-TODO.md)
+
 ## Database Schema
 
 ```mermaid

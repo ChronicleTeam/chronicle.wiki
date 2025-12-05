@@ -1,5 +1,8 @@
 # System Architecture
-Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture) for its design. 
+
+> Merge this page with other pages
+
+Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture) for its architecture. 
 
 ## High-Level Design
 ### Front-end

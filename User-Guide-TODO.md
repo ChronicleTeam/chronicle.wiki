@@ -71,7 +71,7 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 ---  
 
 ### **Notes**  
-- For troubleshooting or additional assistance, contact chronicleteam@.  
+- For troubleshooting or additional assistance, contact chronicleteam@.
 - Ensure all unsaved changes are confirmed before exiting the system.  
 
 
