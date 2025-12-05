@@ -3,17 +3,19 @@
 ## Contributions
 
 
-| Member         | Contributions                                                   | Time (11 weeks) |
-| -------------- | --------------------------------------------------------------- | --------------- |
+| Member         | Contributions                      | Time (22 weeks) |
+| -------------- | ---------------------------------- | --------------- |
 | Rémi Gros-Jean | Client liason, backend, deployment | 10 hours/week   |
-| Madeline Orr   | Initial architecture, backend                | 10 hours/week    |
-| Jeremy Dufour  | UI design and frontend      | 10 hours/week   |
-| Baba Ly        | Frontend  | 10 hours/week    |
+| Madeline Orr   | Initial architecture, backend      | 10 hours/week   |
+| Jeremy Dufour  | UI design, frontend                | 10 hours/week   |
+| Baba Ly        | Frontend                           | 10 hours/week   |
 
 
-## Issues encountered
+## First semester
 
 Here is a list of each issue we've encountered and how we fixed them:
+
+### Challenges
 
 **Child table design and implementation**
 
@@ -32,23 +34,7 @@ When implementing the Field kind editor, where users are able to change certain 
 
 One goal for the field editor was to provide an overview of all changes made to the fields to the user before confirming their changes. Creating and maintaining such a list over the course of the editing session manually would have been a nightmare to debug, as users make and undo changes at will. Instead, Svelte's `$derived` was leveraged. When the field editor first starts up, it imports the table as it is stored in the backend. This table is subsequently copied, and this copy is what gets modified by the user during the editing session. `$derived` values are then used to determine the difference between the old table and the new table as the reactive states are updated. In this way, changes are tracked automatically and can then be converted to a human-readable format when necessary.
 
-
-
-## Wiki documents
-
-- [Home page](Home.md)
-- [Client Meetings](Client-Meetings.md)
-- [Deployement and Installation](Deployment-and-Installation.md)
-- [Design Specifications](Design-Specifications.md)
-- [Implementation-Details](Implementation-Details.md)
-- [System Architecture](System-Architecture.md)
-- [System Requirements](System-Requirements.md)
-- [Testing](Testing.md)
-- [User Guide](User-Guide.md)
-- [References](References.md)
-- [Project Proposal](Project-Proposal-(OLD).md)
-
-## Plan reflection
+### Plan reflection
 
 For the first semester, we have completed everything we planned to include in our MVP:
 - UI and functionality for the following
@@ -78,3 +64,14 @@ Our plan for the second semester are to complete the following tasks:
   - Setting disk usage limits
   - Managing user ressources
 - Integration and deployment for client organization
+
+## Second semester
+
+
+### Challenges
+
+TODO
+
+### Plan reflection
+
+TODO

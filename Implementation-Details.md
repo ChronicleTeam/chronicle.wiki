@@ -5,24 +5,34 @@
 ### Back-end
 The back-end code has the following file structure:
 
-- `migrations/`: Database schema.
-- `src/`: Application source code.
-  - `db/`: Database entity manipulation.
-  - `io/`: File imports and exports.
-  - `model/`: Model type definitions for responses, requests, and entities.
-  - `routes/`: Application router definition and route handlers.
-  - `main.rs`: Entry point of the application binary.
-  - `error.rs`: Custom Error type used accross the API.
-  - `*/data/`: Code concerning the data management feature.
-  - `*/viz/`: Code concerning the dashboard canvas feature.
-  - `*/users.rs`: Code concerning user authentication and authorization.
-- - `*/test/`: Unit tests.
-- `Cargo.toml`: Depedencies.
+- `migrations/`: Database SQL schema
+- `src/`: Application source code
+  - `db/`: Database entity manipulation
+  - `io/`: File imports and exports
+  - `model/`: Model type definitions for responses, requests, and entities
+  - `routes/`: Application router definition and route handlers
+  - `main.rs`: Entry point of the application binary
+  - `lib.rs`: Application configuration and router initialization
+  - `auth.rs`: Authentication logic and configuration
+  - `error.rs`: Custom Error type used accross the API
+  - `docs.rs`: OpenAPI utilities and configuration
+  - `test_util.rs`: Testing utilities
+  - `<module>/data/`: Data management features
+    - `tables.rs`: Tables holding user data
+    - `fields.rs`: Fields within tables representing typed columns
+    - `entries`: Entries within tables holding the user data in rows
+  - `<module>/viz/`: Data visualization features
+    - `dashboards`: Dashboard canvas of multiple charts
+    - `charts.rs`: Charts visualizing data from user tables
+    - `axes.rs`: Axes within a chart defining the data being visualized
+  - `<module>/users.rs`: User management and login/logout
+  - `<module>/access.rs`: User access control managment
+- `Cargo.toml`: Depedencies
 
 
 The back-end is seperated into four distinct module with different responsabilities.
 
-`db/` is responsible for all database queries and interactions. The module defines functions to manipulate and read from the database. 
+`db` is responsible for all database queries and interactions. The module defines functions to manipulate and read from the database. 
 
 All functions include the following in their signature:
 - Database connection argument:
@@ -39,22 +49,22 @@ All functions include the following in their signature:
   sqlx::Result<*something*>
   ```
 
- `io/` is responsible for import/export functions for user tables and charts. For imports, functions take a reader and return a DTO. For exports, functions borrow a mutable writer and take a DTO and don't return anything. 
+ `io` is responsible for import/export functions for user tables and charts. For imports, functions convert the data from a reader into a struct. For exports, functions take data from a struct and convert it to a writer.
 
-`model/` is responsible for defining the types modeling the database entites, responses, and requests. Response types implement `serde::Serialize`,requests types implement `serde::Deserialize`, and database entities implement `sqlx::FromRow` or `sqlx::Type`.
+`model` is responsible for defining the types modeling the database entites, responses, and requests. Responses and requests can be serialized to/deserialized from JSON using `serde_json`, and application entities map to database tables using `sqlx`.
 
-`routes/` is responsible for validating requests, preparing responses, and calling functions from other modules. Route handler follow the REST conventions of HTTP. 
+`routes` is responsible for handling API requests and returning the appropriate response. Handles perform validation and gracefully handle user errors by returning the correct HTTP code. Routes follow the REST pattern. 
 
 The request parameters is defined by the handler's function signature (extractor types):
 - `AuthSession`: Get the currently logged in user. Returns error if user is not authenticated.
 - `State<ApiState>`: Get the API database connection pool and configuration.
-- `Path<*something*>`: Extract the path parameters.
-- `Json<*something*>`: Extract the request JSON. Returns error on parsing failure.
-- `Form<*something*>`: Extract the request form. Returns error on parsing failure.
+- `Path<...>`: Extract the path parameters.
+- `Json<...>`: Extract the request JSON. Returns error on parsing failure.
+- `Form<...>`: Extract the request form. Returns error on parsing failure.
 - `Multipart`: Extract the request multipart. Used for passing files.
 
 As for the return data:
-- `ApiResult<Json<*something*>>`: Return JSON data or API error.
+- `ApiResult<Json<...>>`: Return JSON data or API error.
 - `ApiResult<Vec<u8>>`: Return raw bytes or API error.
 
 
@@ -86,16 +96,13 @@ Each route has a `+page.svelte` and an optional `+layout.svelte` file which Svel
 The `lib/` folder structure does not influence SvelteKit's filesystem-based routing. It is instead organized by purpose. The `api/` folder provides an abstraction layer to make API requests, the `components/` folder holds shared svelte components, the `types/` folder holds TypeScript type definitions, and the `user.svelte.ts` file holds user-related logic. This code is used by webpages in the `routes/` directory. 
 
 
-## Key Features & Modules
-
+## Key Features
 
 ### Data management
 
 The feature allows users to manage data in tabular format. Users can create tables, fields, and entries. Each field has a defined type, ensuring data integrity, and tables can easily be imported and exported in common file formats. Moreover, sub-tables can be created to represent a collection associated to a single entry.
 
-> :warning: Data sharing features unfinished
-
-#### Entites:
+#### Entites
 
 - **Table**
   - Name
@@ -114,7 +121,7 @@ Represents a field or column in a table. Some extra option can be configured dep
 - **Entry**
   - Cells
 
-Represent an entry or row in a table. The exact type of each cell depends on the table's fields.
+Represent a row in a table. The exact type of each cell depends on the table's fields.
 
 **Operations**
 
@@ -126,7 +133,7 @@ Represent an entry or row in a table. The exact type of each cell depends on the
 - Get table fields
 - Set table fields order
 - Get table children
-- Get a table's fields, entries and child tables
+- Get a table and its fields, entries, and child tables
 - Import a table from CSV or Excel
 - Export a table to CSV or Excel
 
@@ -134,9 +141,7 @@ Represent an entry or row in a table. The exact type of each cell depends on the
 
 This feature allows users to create dashboards containing charts, which visualize data from user tables. Charts are composed of axes, which can represent the X and Y axis, labels, colors, and more. Axes can optionally be aggregates and use a table's field as a data source. The dashboard canvas also allows users to resize and position the charts to create a visually appeallign dashboard.
 
-> :warning: Dashboard sharing features unfinished
-
-#### Entites:
+#### Entites
 
 - **Dashboard**
   - Name
@@ -163,4 +168,51 @@ Represents an axis in a chart with a specific axis type and can optionally have 
   - Charts
 - Get all user dashboards
 - Get dashboard charts
-- Set a chart's axes.
+- Get a chart and its axes and data points
+- Set a chart's axes
+
+### Access control and management
+
+This feature allows users to share access their ressources with other users. Resources are either dashboards or tables, and they have three different access roles:
+- Viewer: Can view all the content of the resource.
+- Editor: Can perform create/update/delete operations on the resource's content.
+- Owner: Can modify the resource's metadata, delete it, and manage access.
+
+Each role has the same priviledges as all previous roles. The "content" of the resource refers to the table entries or the dashboard charts and axes.
+
+#### Entities
+
+- **Access**
+  - Resource Reference
+  - User Reference
+  - Access Role
+
+**Operations**
+
+- Create/Update/Delete access
+- Get all access for a resource
+
+By default, resources created by users will grant them the Owner role. Each resource will have at least one owner.
+
+### User management
+
+This feature is restricted to admin users. One such user is always present in the system. Admin can manage user accounts.
+
+#### Entities
+
+- **User**
+  - Username
+  - Password Hash
+  - Admin Flag
+
+Usernames are unique across the system. The password hash is used to verify user passwords without having to store them.
+
+**Operations**
+
+- Create/Update/Delete user
+- Get all users
+
+### User authentication
+
+This feature provides login/logout features for user sessions. Upon login, users receive a session token which is used on subsequent requests. This token expires after a certain time or upon logout.
+
