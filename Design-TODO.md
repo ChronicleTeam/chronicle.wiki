@@ -195,7 +195,13 @@ Documentation code and testing code is put into submodules named `docs` and `tes
 
 #### Database
 
-The application's database is a PostgreSQL instance. 
+The application's database is a PostgreSQL instance.
+
+Entity Relationship Diagram:
+
+![Database schema](db.png)
+
+Our schema features some unusual relationships since some database objects are dynamically created. Table entities are associated with an actual SQL table, and field entites define its columns. As for charts
 
 ### Frontend TODO
 Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) for styling.
