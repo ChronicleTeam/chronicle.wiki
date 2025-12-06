@@ -114,10 +114,10 @@ Usernames are unique across the system. The password hash is used to verify user
 This feature provides login/logout features for user sessions. Upon login, users receive a session cookie which is used on subsequent requests. This cookie expires after a certain time or upon logout.
 
 
-### UI/UX TODO
+### UI/UX 
 One major part of fulfilling Chronicle's goal to make data analysis simpler is to make an easy-to-use interface. With that in mind, the top priority when designing the UI is to not overwhelm the user. To accomplish this, functionality is split across multiple screens each accessible by buttons in plain sight. Wherever feasible, type-specific input fields are used as passive input validation. 
 
-Colors are mostly neutral, with important buttons (e.g. cancel / delete buttons) in more vibrant colors to make them stand out. A generally "rounder" look is used in the designs to make the UI feel more inviting.
+DaisyUI was used as a framework to give the final product a more unified look. Colors are mostly neutral, with important buttons (e.g. cancel / delete buttons) in more vibrant colors to make them stand out. A generally "rounder" look is used in the designs to make the UI feel more inviting.
 
 The UI mockups for the data management side of the app can be found in the [Data Management Section](https://github.com/ChronicleTeam/).
 
