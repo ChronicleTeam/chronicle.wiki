@@ -19,16 +19,16 @@ Here is a list of each issue we've encountered and how we fixed them:
 
 **Child table design and implementation**
 
-We had some initial trouble designing the data structures and database schema to allow users to create child tables. we initially though about creating a recursive data structure where a field can refer to a another table. We decided against it and instead, each table has an optional parent ID. Child tables are identical to regular tables except that they contain a reference to an entry in the parent table. This made it so almost no API changes were necessary.
+We had some initial trouble designing the data structures and database schema to allow users to create child tables. We initially thought about creating a recursive data structure where a field can refer to another table. We decided against it, and instead, each table has an optional parent ID. Child tables are identical to regular tables except that they contain a reference to an entry in the parent table. This made it so that almost no API changes were necessary.
 
 
 **Charts and axis creation API**
 
-Designing the chart and axis creation API was challenging because we wanted a generic API that applies to all different chart types. So, we took inspiration from Tableau software and decided to represent every kind of data visualisation as a list of axes. Each axis refers to a field in a table and can optionally have an aggregate function. This made creating the dynamic SQL view for the chart simple. We also assign an axis type for each axis for the front-end to know how do build the chart (e.g. x and y axis, label, tooltip, etc).
+Designing the chart and axis creation API was challenging because we wanted a generic API that applies to all different chart types. So, we took inspiration from Tableau software and decided to represent every kind of data visualization as a list of axes. Each axis refers to a field in a table and can optionally have an aggregate function. This made creating the dynamic SQL view for the chart simple. We also assign an axis type for each axis for the front-end to know how to build the chart (e.g. x and y axis, label, tooltip, etc).
 
 **Field kind editing**
 
-When implementing the Field kind editor, where users are able to change certain field parameters like the range of acceptable values, chronicle needed to dynamically change the number and types of inputs depending on the type of field being edited. For example, an Integer field would need two number inputs to set a range, while the Text Field only needs a checkbox-type input to indicate whether it is required. To solve this, a custom component, VariableInput, was built. Alongside a new InputParameter type, it allowed Chronicle to change the inputs on display based on the current state of the fields.
+When implementing the Field kind editor, where users are able to change certain field parameters like the range of acceptable values, Chronicle needed to dynamically change the number and types of inputs depending on the type of field being edited. For example, an Integer field would need two number inputs to set a range, while the Text Field only needs a checkbox-type input to indicate whether it is required. To solve this, a custom component, VariableInput, was built. Alongside a new InputParameter type, it allowed Chronicle to change the inputs on display based on the current state of the fields.
 
 **Field edit summary**
 
@@ -51,9 +51,9 @@ For the first semester, we have completed everything we planned to include in ou
      - Axis types: x, y, label, detail
      - Chart generation
   - User authentication
-- Back-end and front-end remote deployement using managed services
+- Back-end and front-end remote deployment using managed services
 
-Our plan for the second semester are to complete the following tasks:
+Our plan for the second semester is to complete the following tasks:
 - Back-end and front-end unit testing
 - UI design review and user feedback
 - Table and dashboard sharing, access control, and ownership transfer
@@ -62,8 +62,8 @@ Our plan for the second semester are to complete the following tasks:
 - Administrator page
   - Create/delete users
   - Setting disk usage limits
-  - Managing user ressources
-- Integration and deployment for client organization
+  - Managing user resources
+- Integration and deployment for the client organization
 
 ## Second semester
 
@@ -71,11 +71,11 @@ Our plan for the second semester are to complete the following tasks:
 
 **Testing dynamic SQL**
 
-Chronicle's backend features dynamic SQL queries that change structure depedending on user input. These queries were difficult to verify and were the greatest source of bugs. Additionally, these queries accomodate many different data types depending on field kinds and axis aggregates, which makes testing all combinations and edge cases unreasonable.
+Chronicle's backend features dynamic SQL queries that change structure depending on user input. These queries were difficult to verify and were the greatest source of bugs. Additionally, these queries accommodate many different data types depending on field kinds and axis aggregates, which makes testing all combinations and edge cases unreasonable.
 
 **Testing coverage**
 
-Chronicle has a high flexibility in user inputs which allows for many possible combinations. For instance, users may attempt operations with an invalid access role or may create tables with different combinations of fields. This necessitates testing many scenarios and edge cases and results in a time consuming effort to achieve a satifying coverage.
+Chronicle has a high flexibility in user inputs, which allows for many possible combinations. For instance, users may attempt operations with an invalid access role or may create tables with different combinations of fields. This necessitates testing many scenarios and edge cases, and results in a time-consuming effort to achieve satisfying coverage.
 
 ### Work completed
 
@@ -97,9 +97,29 @@ Here's what we did not have the time or resources to do:
 - Client on-site deployment
 - Gather comprehensive user feedback
 
-## Lessons Learned TODO
+## Lessons Learned
 
+We learned several lessons over the course of this project, both in terms of what worked well and what didn't.
 
+Things that worked well include:
+- Rust for backend/data-management.
+- Formalized project management is beneficial.
+- GCP was easy to use.
+- Separate Git branches by feature and member.
+- New skills and knowledge acquired.
+
+For these, one of the first decisions we made for our backend architecture was to use Rust and its accompanying tooling, and that decision turned out to be one of the best choices we made. The type system allowed for seamless integration and quality of life with our database schemas, the surrounding tooling (such as cargo) accelerated development dramatically with easy package management, documentation, and testing, and Rust's design philosophy pre-emptively prevented many potential issues we might've encountered had we chosen a different language.
+
+Things that didn't:
+- Maintaining a consistent work schedule during the off-season.
+- Part-time scheduling conflicts.
+- Thorough testing, which now occupies more LOC than non-tests. 
+
+By far the two largest conflicts encountered were the attempts to return to the project after the off-season, causing large amounts of delays as people re-acquainted themselves with the project's large codebase, and properly balancing priorities from other classes and life responsibilities with the project. A project of this scale does not lend itself well to part-time work, and especially not with a 4-month break in the middle. A better decision would have been to maintain a higher level of work output during the off-season.
+
+While we do take pride in our rigorous test suite and acknowledge that the overwhelming majority of our written code was on critical functionality that laid the groundwork for this project should it go forward, we also must note that this took up an insane amount of time and effort. 
+
+Lastly, we believe it was extremely important that this project was used more as a critical chance for learning necessary skills for us going forward as engineers, and it taught us many valuable skills and a wealth of knowledge we can now use in the years to come.
 
 ## Final Achievements TODO
 
