@@ -202,20 +202,23 @@ Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.
 
 The front-end code has the following file structure:
 
-- `static/`: Staticly served files.
-- `src/`: Application source code.
-  - `lib/`: Utility code.
-    - `api/`: API interaction.
-    - `components/`: Reusable Svelte UI components.
-    - `types/`; Model type definitions.
-  - `routes/`: Website URL routes.
-    - `login/`, `logout/`, `register/`: User authentication pages.
-    - `(authGuarded)/`: Remaining pages, requires authentication.
-      - `tables/`: Data management pages.
-        - `[table_id]/`: Table view.
+- `static/`: Staticly served files
+- `src/`: Application source code
+  - `lib/`: Utility code
+    - `api/`: API interaction
+    - `components/`: Reusable Svelte UI components
+    - `types/`; Model type definitions
+  - `routes/`: Website URL routes
+    - `login/`, `logout/`: User authentication pages
+    - `(authGuarded)/`: Remaining pages, requires authentication
+      - `tables/`: Data management views
+        - `[table_id]/`: Table view
           - `edit/`: Field editing view
-          - `subtables/`: Subtable view
-      - `dashboards/`: Page for dashboard management.
+          - `subtables/`: Subtable views
+      - `dashboards/`: Dashboard management views
+        - `[dashboard_id]/`: Dashboard view
+          - `charts/[chart_id]/edit/`: Chart editing view
+      - `users/`: User management view
       - `+page.svelte`: Home page.
       - `+layout.svelte`: shared page layout
   - `app.html`, `app.css`, `app.d.ts`: Top-level Svelte application.
