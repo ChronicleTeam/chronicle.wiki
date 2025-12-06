@@ -197,7 +197,7 @@ Documentation code and testing code is put into submodules named `docs` and `tes
 
 The application's database is a PostgreSQL instance. 
 
-### Frontend TODO
+### Frontend
 Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) and [DaisyUI](https://daisyui.com/) for styling.
 
 The front-end code has the following file structure:
