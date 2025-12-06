@@ -7,7 +7,7 @@
 | -------------- | ---------------------------------- | --------------- |
 | Rémi Gros-Jean | Client liason, backend, deployment | 10 hours/week   |
 | Madeline Orr   | Initial architecture, backend      | 10 hours/week   |
-| Jeremy Dufour  | UI design, frontend                | 10 hours/week   |
+| Jeremy Dufour  | UI design, frontend                | 9.5 hours/week   |
 | Baba Ly        | Frontend                           | 10 hours/week   |
 
 
