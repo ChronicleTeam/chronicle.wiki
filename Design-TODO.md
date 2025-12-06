@@ -198,7 +198,7 @@ Documentation code and testing code is put into submodules named `docs` and `tes
 The application's database is a PostgreSQL instance. 
 
 ### Frontend TODO
-Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) for styling.
+Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) and [DaisyUI](https://daisyui.com/) for styling.
 
 The front-end code has the following file structure:
 
@@ -211,7 +211,10 @@ The front-end code has the following file structure:
   - `routes/`: Website URL routes.
     - `login/`, `logout/`, `register/`: User authentication pages.
     - `(authGuarded)/`: Remaining pages, requires authentication.
-      - `tables/`: Page for data management.
+      - `tables/`: Data management pages.
+        - `[table_id]/`: Table view.
+          - `edit/`: Field editing view
+          - `subtables/`: Subtable view
       - `dashboards/`: Page for dashboard management.
       - `+page.svelte`: Home page.
       - `+layout.svelte`: shared page layout
