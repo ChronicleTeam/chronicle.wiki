@@ -43,7 +43,7 @@ With all critical functions covered, we end with a practical coverage of 100%.
 
 ### Frontend
 
-Successful tests: 112/112
+Successful tests: 109/109
 
 | Function Coverage | Line Coverage      | Region Coverage    |
 | ----------------- | ------------------ | ------------------ |
