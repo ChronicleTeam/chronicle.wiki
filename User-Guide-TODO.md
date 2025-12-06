@@ -37,7 +37,7 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 
 #### **Exporting a Table**  
 1. Click **Export**.  
-2. Select your preferred format:  
+2. Select your preferred format from the list below of currently supported formats:  
    - **CSV**  
    - **Excel Spreadsheet**  
 

@@ -114,10 +114,10 @@ Usernames are unique across the system. The password hash is used to verify user
 This feature provides login/logout features for user sessions. Upon login, users receive a session cookie which is used on subsequent requests. This cookie expires after a certain time or upon logout.
 
 
-### UI/UX TODO
+### UI/UX 
 One major part of fulfilling Chronicle's goal to make data analysis simpler is to make an easy-to-use interface. With that in mind, the top priority when designing the UI is to not overwhelm the user. To accomplish this, functionality is split across multiple screens each accessible by buttons in plain sight. Wherever feasible, type-specific input fields are used as passive input validation. 
 
-Colors are mostly neutral, with important buttons (e.g. cancel / delete buttons) in more vibrant colors to make them stand out. A generally "rounder" look is used in the designs to make the UI feel more inviting.
+DaisyUI was used as a framework to give the final product a more unified look. Colors are mostly neutral, with important buttons (e.g. cancel / delete buttons) in more vibrant colors to make them stand out. A generally "rounder" look is used in the designs to make the UI feel more inviting.
 
 The UI mockups for the data management side of the app can be found in the [Data Management Section](https://github.com/ChronicleTeam/).
 
@@ -203,22 +203,28 @@ Entity Relationship Diagram:
 
 Our schema features some unusual relationships since some database objects are dynamically created. Table entities are associated with an actual SQL table, and field entites define its columns. As for charts
 
-### Frontend TODO
-Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) for styling.
+### Frontend
+Chronicle makes use of [Svelte](https://svelte.dev/)+[SvelteKit](https://svelte.dev/docs/kit/introduction)'s modular component system for structure along with [Tailwind CSS](https://tailwindcss.com/) and [DaisyUI](https://daisyui.com/) for styling.
 
 The front-end code has the following file structure:
 
-- `static/`: Staticly served files.
-- `src/`: Application source code.
-  - `lib/`: Utility code.
-    - `api/`: API interaction.
-    - `components/`: Reusable Svelte UI components.
-    - `types/`; Model type definitions.
-  - `routes/`: Website URL routes.
-    - `login/`, `logout/`, `register/`: User authentication pages.
-    - `(authGuarded)/`: Remaining pages, requires authentication.
-      - `tables/`: Page for data management.
-      - `dashboards/`: Page for dashboard management.
+- `static/`: Staticly served files
+- `src/`: Application source code
+  - `lib/`: Utility code
+    - `api/`: API interaction
+    - `components/`: Reusable Svelte UI components
+    - `types/`; Model type definitions
+  - `routes/`: Website URL routes
+    - `login/`, `logout/`: User authentication pages
+    - `(authGuarded)/`: Remaining pages, requires authentication
+      - `tables/`: Data management views
+        - `[table_id]/`: Table view
+          - `edit/`: Field editing view
+          - `subtables/`: Subtable views
+      - `dashboards/`: Dashboard management views
+        - `[dashboard_id]/`: Dashboard view
+          - `charts/[chart_id]/edit/`: Chart editing view
+      - `users/`: User management view
       - `+page.svelte`: Home page.
       - `+layout.svelte`: shared page layout
   - `app.html`, `app.css`, `app.d.ts`: Top-level Svelte application.
