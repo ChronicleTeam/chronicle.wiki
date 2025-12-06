@@ -156,6 +156,17 @@ Chronicle shared dashboards must have the following access rights: Owner, Editor
 
 **Priority:** 3
 
+### User management
+***
+Chronicle must support creating, updating, and deleting users.
+
+**Priority:** 4
+
+***
+Chronicle must only allow users with administrator access to manage users.
+
+**Priority:** 3
+
 
 ## Non-functional Requirements
 ***
@@ -164,24 +175,12 @@ The system shall be accessible through a browser-based web application
 **Priority:** 4
 
 ***
-The system shall be accessible only to autheticated users.
+The system shall only be accessible to autheticated users.
 
 **Priority:** 3
-
-***
-The system shall not authorize non-admin users to modify the ressources of other users unless granted explicit access via the sharing features.
-
-**Priority:** 3
-
-***
-The system shall authorize admin users to modify user accounts and their ressources.
-
-**Priority:** 2
 
 ***
 The system shall limit the  disk space usage of individual users.
 
 **Priority:** 2
 
-
-## Constraints & Assumptions
