@@ -9,9 +9,6 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 - Enter your **username** and **password** in the designated fields.  
 - Click **Login** to access the system.  
 
-#### **Registration**  
-*This feature is currently unavailable and will be introduced in a future update.*  
-
 ---  
 
 ### **2. Data Management**  
@@ -69,6 +66,23 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 4. Click **Save** to confirm.  
 
 ---  
+### **4. Access Management**  
+Note: The access management modal is found by clicking the **Share** button while viewing a table or dashboard as an owner.
+
+#### **Giving a user access**  
+1. Enter a valid username in the username field at the bottom of the modal.  
+2. Select a role for the user in the dropdown. There are three roles available:
+   - Owner: Full control over table
+   - Editor: Add, Modify, and Delete rows, but table columns cannot be changed
+   - Viewer: Cannot modify table in anyway, but may still view and export
+3. Click **Add** to give the user access
+
+#### **Changing user access**  
+1. Find the user in the user list whose permissions you want to change
+2. On the right-hand side of that list item, click on the button in the **Change to:** button cluster corresponding to the role you wish the user to have.
+3. **Alternatively**, if you wish to completely revoke access from the user, select the red **X** button on the right-hand side of the user to do so. This user may be given access again later on using the same steps outlined above.
+
+---
 
 ### **Notes**  
 - For troubleshooting or additional assistance, contact chronicleteam@.
