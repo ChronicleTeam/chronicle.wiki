@@ -32,7 +32,17 @@ The data management menu can be found by clicking the menu (☰) button on the t
 #### **Adding a Row**  
 1. Click **Add Row**.  
 2. Enter the required data.  
-3. Click **Save** to confirm.  
+3. Click **Save** to confirm. 
+
+#### **Editing a Row**  
+1. Double-click on the row you wish to edit.  
+2. Enter the required data.  
+3. Click **Save** to confirm.
+
+#### **Deleting a Row**  
+1. Double-click on the row you wish to delete.  
+3. Click **Delete Entry**.
+3. Click **Confirm Delete** to confirm.
 
 #### **Exporting a Table**  
 1. Click **Export**.  
