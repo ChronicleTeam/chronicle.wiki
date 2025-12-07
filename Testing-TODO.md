@@ -29,9 +29,11 @@ These functions are utilities created to reduce code bloat and prevent repeated 
 The frontend testing strategy is split into two categories: unit testing and browser testing.
 
 - Unit testing
+
 Unit testing was done with Vitest and mostly tested the API-calling functions found in `lib/api/`. The goal for unit testing was to test every API-calling function for correctness, which was mostly done except for a few outlying examples.
 
 - Browser testing
+
 Since the bulk of the frontend code is found within the Svelte components themselves, a more advanced testing method had to be used to these. Vitest Browser mode was used to test these components a in a real browser environment to ensure the tests correspond with user experience. The goal of the tests was to walk through common user paths for the different components. Due to difficulties in setting up this form of testing, component coverage is lower than expected.
 
 
