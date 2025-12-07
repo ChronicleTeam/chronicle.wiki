@@ -41,7 +41,7 @@ The data management menu can be found by clicking the menu (☰) button on the t
 
 #### **Deleting a Row**  
 1. Double-click on the row you wish to delete.  
-3. Click **Delete Entry**.
+2. Click **Delete Entry**.
 3. Click **Confirm Delete** to confirm.
 
 #### **Exporting a Table**  
