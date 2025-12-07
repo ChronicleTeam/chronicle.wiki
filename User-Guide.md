@@ -97,13 +97,21 @@ The access management modal is found by clicking the **Share** button while view
 The user management menu can be found by clicking the menu (☰) button on the top-left corner of the app, and selecting **User Management**. 
 
 
-#### **Giving a user access**  
-1. Enter a valid username in the username field at the bottom of the modal.  
-2. Select a role for the user in the dropdown. There are three roles available:
-   - Owner: Full control over table
-   - Editor: Add, Modify, and Delete rows, but table columns cannot be changed
-   - Viewer: Cannot modify table in anyway, but may still view and export
-3. Click **Add** to give the user access
+#### **Creating a User**  
+1. Enter a valid username in the username field of the **Create User** box at the top of the menu.  
+2. Enter a valid password in the password field of the same box.
+3. Click **Create** to create the user.
+
+#### **Editing a User**  
+1. Find the user you wish to edit in the user list
+2. Click **Edit** on that user's entry in the list.
+3. Change the email and/or password of the user
+4. Click **Save** to save the changes
+
+#### **Deleting a User**  
+1. Find the user you wish to edit in the user list
+2. Click **Delete** on that user's entry in the list.
+3. Click **Ok** in the confirmation popup to confirm
 
 ---
 
