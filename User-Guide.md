@@ -12,6 +12,8 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 ---  
 
 ### **2. Data Management**  
+The data management menu can be found by clicking the menu (☰) button on the top-left corner of the app, and selecting **Data Management**. 
+
 #### **Creating a Table**  
 1. Click **Add Table**.  
 2. Enter a **name** for your new table **or** import an existing table.  
@@ -40,7 +42,9 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
 
 ---  
 
-### **3. Dashboards**  
+### **3. Dashboards**
+The dashboards menu can be found by clicking the menu (☰) button on the top-left corner of the app, and selecting **Dashboards**.
+
 #### **Creating a Dashboard**  
 1. Click **Add Dashboard**.  
 2. Enter a name.  
@@ -65,9 +69,12 @@ This guide provides step-by-step instructions for accessing and utilizing key fe
    - **Aggregation Method** (if applicable)  
 4. Click **Save** to confirm.  
 
----  
-### **4. Access Management**  
-Note: The access management modal is found by clicking the **Share** button while viewing a table or dashboard as an owner.
+--- 
+
+### **4. Access Management**
+**Note:** The access management modal is only available to the owner(s) of the respective resource.
+
+The access management modal is found by clicking the **Share** button while viewing a table or dashboard
 
 #### **Giving a user access**  
 1. Enter a valid username in the username field at the bottom of the modal.  
@@ -81,6 +88,22 @@ Note: The access management modal is found by clicking the **Share** button whil
 1. Find the user in the user list whose permissions you want to change
 2. On the right-hand side of that list item, click on the button in the **Change to:** button cluster corresponding to the role you wish the user to have.
 3. **Alternatively**, if you wish to completely revoke access from the user, select the red **X** button on the right-hand side of the user to do so. This user may be given access again later on using the same steps outlined above.
+
+--- 
+
+### **4. User Management**
+**Note:** The user management menu is only available to Admins.
+
+The user management menu can be found by clicking the menu (☰) button on the top-left corner of the app, and selecting **User Management**. 
+
+
+#### **Giving a user access**  
+1. Enter a valid username in the username field at the bottom of the modal.  
+2. Select a role for the user in the dropdown. There are three roles available:
+   - Owner: Full control over table
+   - Editor: Add, Modify, and Delete rows, but table columns cannot be changed
+   - Viewer: Cannot modify table in anyway, but may still view and export
+3. Click **Add** to give the user access
 
 ---
 
