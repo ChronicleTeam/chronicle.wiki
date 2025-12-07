@@ -40,8 +40,8 @@ Successful tests: 112/112
 
 ### Frontend
 
-Successful tests: 109/109
+Successful tests: 108/108
 
-| Function Coverage | Line Coverage      | Region Coverage    |
+| Function Coverage | Line Coverage      | Branch Coverage    |
 | ----------------- | ------------------ | ------------------ |
-| 69.26%            | 82.19%             | 88.56%             |
+| 69.13%            | 79.1%              | 88.6%              |
