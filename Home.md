@@ -130,15 +130,15 @@ Lastly, we believe it was extremely important that this project was used more as
 
 ## Final Achievements
 
-- Backend
+### Backend
 
-We have created a well tested, organized, and documented Rust Axum API that exposes all the core functionality of Chronicle. Our backend implements logic to generate DDL SQL statements to store user data in a user defined format.
+We have created a well-tested, organized, and documented Rust Axum API that exposes all the core functionality of Chronicle. Our backend implements logic to generate DDL SQL statements to store user data in a user-defined format.
 
-- Frontend
+### Frontend
 
 We have designed a clean and minimalist UI that is intuitive and aesthetically appealing. Our frontend implements the logic necessary to dynamically generate tables and charts and is thoroughly tested.
 
-- Deployment and CI/CD
+### Deployment and CI/CD
 
 We used Terraform to decoratively build and maintain Google Cloud Platform resources to deploy Chronicle in a production environment and manage CI/CD.
 
