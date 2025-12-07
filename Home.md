@@ -80,6 +80,10 @@ Chronicle has a high flexibility in user inputs, which allows for many possible 
 **Browser testing**
 
 An important part of testing the frontend was to test in an automated browser component. This was done to test the frontend of the app using the same interface the end-user would have to use. The process to setup this testing environment turned out to be more difficult than expected. For example, the Playwright backend for Vitest Browser mode insisted on using its own versions of the test browsers to conduct the tests, which did not interact well with the operating system of some. One browser did not work nicely with the tests for unknown reasons, and much time was spent trying to find the root cause of this problem to no avail.
+
+**Frontend URL Refactor** 
+
+To better reflect a traditional website, the frontend was refactored to rely more on the URL to determine the frontend’s state (as opposed to storing state in a single component, which would have multiple views). Due to the new way data fetching was implemented to complement the refactor, there were some difficulties in finding the right way to refresh state. Time had to be spent looking more into Svelte documentation to achieve behaviour similar to the pre-refactor fronted. However, in the end, the refactor improved UX and organized the frontend code in a better way. 
 ### Work completed
 
 For the second semester, we completed our main tasks and features:
