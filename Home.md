@@ -77,6 +77,8 @@ Chronicle's backend features dynamic SQL queries that change structure depending
 
 Chronicle has a high flexibility in user inputs, which allows for many possible combinations. For instance, users may attempt operations with an invalid access role or may create tables with different combinations of fields. This necessitates testing many scenarios and edge cases, and results in a time-consuming effort to achieve satisfying coverage.
 
+**Browser testing**
+An important part of testing the frontend was to test in an automated browser component. This was done to test the frontend of the app using the same interface the end-user would have to use. The process to setup this testing environment turned out to be more difficult than expected. For example, the Playwright backend for Vitest Browser mode insisted on using its own versions of the test browsers to conduct the tests, which did not interact well with the operating system of some. One browser did not work nicely with the tests for unknown reasons, and much time was spent trying to find the root cause of this problem to no avail.
 ### Work completed
 
 For the second semester, we completed our main tasks and features:
