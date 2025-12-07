@@ -140,5 +140,5 @@ We have designed a clean and minimalist UI that is intuitive and aesthetically a
 
 ### Deployment and CI/CD
 
-We used Terraform to decoratively build and maintain Google Cloud Platform resources to deploy Chronicle in a production environment and manage CI/CD.
+We have used Terraform to build and maintain scalable Google Cloud Platform resources to deploy Chronicle in a production environment and manage CI/CD.
 
