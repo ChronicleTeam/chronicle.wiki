@@ -67,7 +67,7 @@ Our plan for the second semester is to complete the following tasks:
 
 ## Second semester
 
-### Challenges TODO
+### Challenges
 
 **Testing dynamic SQL**
 
