@@ -1,6 +1,6 @@
 # Design
 
-## High-Level Design TODO
+## High-Level Design
 Chronicle uses a Standard [3-tier architecture](https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture). The database is responsible for the persistence of user data. The backend interacts with the database and is responsible for implementing the buisness logic. The frontend interacts with the backend and is responsible for receiving user inputs and displaying user data.
 
 
