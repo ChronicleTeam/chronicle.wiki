@@ -38,8 +38,6 @@ Successful tests: 112/112
 | ----------------- | ------------------ | ------------------ |
 | 94.04% (505/537)  | 95.20% (4939/5188) | 87.53% (6179/7059) |
 
-With all critical functions covered, we end with a practical coverage of 100%.
-
 ### Frontend
 
 Successful tests: 109/109
