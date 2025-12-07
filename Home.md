@@ -136,7 +136,7 @@ We have created a well tested, organized, and documented Rust Axum API that expo
 
 - Frontend
 
-We have design a clean and minimalist UI that is intuitive and aesthetically appealing. Our frontend implements the logic necessary to dynamically generate tables and charts and is thoroughly tested.
+We have designed a clean and minimalist UI that is intuitive and aesthetically appealing. Our frontend implements the logic necessary to dynamically generate tables and charts and is thoroughly tested.
 
 - Deployment and CI/CD
 
