@@ -108,7 +108,7 @@ Things that worked well include:
 - Separate Git branches by feature and member.
 - New skills and knowledge acquired.
 
-For these, one of the first decisions we made for our backend architecture was to use Rust and its accompanying tooling, and that decision turned out to be one of the best choices we made. The type system allowed for seamless integration and quality of life with our database schemas, the surrounding tooling (such as cargo) accelerated development dramatically with easy package management, documentation, and testing, and Rust's design philosophy pre-emptively prevented many potential issues we might've encountered had we chosen a different language.
+For these, one of the first decisions we made for our backend architecture was to use Rust and its accompanying tooling, and that decision turned out to be one of the best choices we made. The type system allowed for seamless integration and quality of life with our database schemas, the surrounding tooling (such as cargo) accelerated development dramatically with easy package management, documentation, and testing, and Rust's design philosophy preemptively prevented many potential issues we might've encountered had we chosen a different language.
 
 Things that didn't:
 - Maintaining a consistent work schedule during the off-season.
@@ -117,9 +117,21 @@ Things that didn't:
 
 By far the two largest conflicts encountered were the attempts to return to the project after the off-season, causing large amounts of delays as people re-acquainted themselves with the project's large codebase, and properly balancing priorities from other classes and life responsibilities with the project. A project of this scale does not lend itself well to part-time work, and especially not with a 4-month break in the middle. A better decision would have been to maintain a higher level of work output during the off-season.
 
-While we do take pride in our rigorous test suite and acknowledge that the overwhelming majority of our written code was on critical functionality that laid the groundwork for this project should it go forward, we also must note that this took up an insane amount of time and effort. 
+While we do take pride in our rigorous test suite and acknowledge that the overwhelming majority of our written code was on critical functionality that laid the groundwork for this project should it go forward, we also must note that this took up an large amount of time and effort. 
 
-Lastly, we believe it was extremely important that this project was used more as a critical chance for learning necessary skills for us going forward as engineers, and it taught us many valuable skills and a wealth of knowledge we can now use in the years to come.
+Lastly, we believe it was extremely important that this project was used more as a critical chance for learning necessary skills for us going forward as engineers, and it taught us many valuable skills we can now use in the years to come.
 
-## Final Achievements TODO
+## Final Achievements
+
+- Backend
+
+We have created a well tested, organized, and documented Rust Axum API that exposes all the core functionality of Chronicle. Our backend implements logic to generate DDL SQL statements to store user data in a user defined format.
+
+- Frontend
+
+We have design a clean and minimalist UI that is intuitive and aesthetically appealing. Our frontend implements the logic necessary to dynamically generate tables and charts and is thoroughly tested.
+
+- Deployment and CI/CD
+
+We used Terraform to decoratively build and maintain Google Cloud Platform resources to deploy Chronicle in a production environment and manage CI/CD.
 
