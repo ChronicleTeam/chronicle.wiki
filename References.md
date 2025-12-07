@@ -12,8 +12,10 @@
 - [NPM](https://www.npmjs.com/)
 - [Svelte + SvelteKit](https://svelte.dev/)
 - [TailwindCSS](https://v3.tailwindcss.com/)
+- [DaisyUI](https://daisyui.com/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/)
+- [Vitest 3](https://v3.vitest.dev/)
 - [Chart.js](https://www.chartjs.org/)
 
 ## Contributors 
