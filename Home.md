@@ -5,10 +5,10 @@
 
 | Member         | Contributions                      | Time (22 weeks) |
 | -------------- | ---------------------------------- | --------------- |
-| Rémi Gros-Jean | Client liason, backend, deployment | 10 hours/week   |
-| Madeline Orr   | Initial architecture, backend      | 10 hours/week   |
+| Rémi Gros-Jean | Client liason, backend, deployment | 9.5 hours/week   |
+| Madeline Orr   | Initial architecture, backend      | 9.5 hours/week   |
 | Jeremy Dufour  | UI design, frontend                | 9.5 hours/week   |
-| Baba Ly        | Frontend                           | 10 hours/week   |
+| Baba Ly        | Frontend                           | 9.5 hours/week   |
 
 
 ## First semester
